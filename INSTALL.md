@@ -1,6 +1,6 @@
 # Install fade.
 
-Guide 42 · App 0.1.25 (28). [Phone-friendly guide](https://immafade.github.io/Fade/).
+Guide 43 · App 0.1.26 (29). [Phone-friendly guide](https://immafade.github.io/Fade/).
 
 You need an iPhone on iOS 27 or later, Wi-Fi, your Apple Account and your iPhone passcode. This way of installing is still being tested.
 
@@ -75,7 +75,7 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **No Install fade. button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, then paste the link below and tap **Get**, or tap **Choose an IPA** and pick the file from this kit.
 
-`https://github.com/immafade/Fade/releases/download/v0.1.25-build28/fade.-0.1.25-unsigned.ipa`
+`https://github.com/immafade/Fade/releases/download/v0.1.26-build29/fade.-0.1.26-unsigned.ipa`
 
 **Update or renewal fails:** check Wi-Fi and LocalDevVPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
@@ -85,6 +85,6 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 ## Downloads
 
-[fade. IPA](https://github.com/immafade/Fade/releases/download/v0.1.25-build28/fade.-0.1.25-unsigned.ipa) · [Offline kit, guide 42](https://github.com/immafade/Fade/releases/download/v0.1.25-build28/fade.-install-kit-42.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
+[fade. IPA](https://github.com/immafade/Fade/releases/download/v0.1.26-build29/fade.-0.1.26-unsigned.ipa) · [Offline kit, guide 43](https://github.com/immafade/Fade/releases/download/v0.1.26-build29/fade.-install-kit-43.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
 
 Enter your Apple password only in the installer or in fade., never on a website.

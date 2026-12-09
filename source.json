@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.26",
+          "buildVersion": "29",
+          "date": "2026-12-09T23:39:59Z",
+          "localizedDescription": "New look: Map, Saved and Settings at the bottom. Schedules in Saved start and stop a location at set times. Signing now renews about once a day instead of on every opening. Not yet checked on an iPhone.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.26-build29/fade.-0.1.26-unsigned.ipa",
+          "size": 7099126,
+          "sha256": "ffbb44751e71e7d034bcb12c1fce877479c346c21c366b59dd9025839af68e16"
+        },
+        {
           "version": "0.1.25",
           "buildVersion": "28",
           "date": "2026-12-09T20:15:39Z",
