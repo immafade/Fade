@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1818"><title>fade. privacy notes</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="./">fade. / Install</a><a class="top-link" href="https://github.com/immafade/Fade/releases">Downloads ↗</a></header>
+<main class="intro">
+<p class="eyebrow">Development preview · December 7, 2026</p>
+<h1>Privacy notes.</h1>
+<p class="lede">fade. operates on your iPhone. This page describes fade. and the direct-install setup tools.</p>
+<h2>The installation website</h2>
+<p>This guide has no analytics scripts, advertising, account forms or cookies set by its own code. GitHub hosts the website and release downloads and may process ordinary request information, such as your IP address, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. External links take you to their respective providers.</p>
+<h2>The app</h2>
+<p>Pairing records, favourites, history, routes and settings are stored locally by fade. Apple’s map, search and directions services receive the requests needed for those features. Public update checks contact the <a href="https://api.github.com/repos/immafade/Fade/releases">GitHub releases API</a>. Opening feedback takes you to this repository’s public GitHub issues.</p>
+<p>This release has no configured statistics or support-upload server. You can copy or export diagnostics yourself; the diagnostic snapshot excludes coordinates, place names, searches, routes, pairing keys, PINs and device identifiers. Review anything you choose to share. Files you export, including route files and backups, are managed by the Files provider you select.</p>
+<p>With Location permission, a user-started session uses Core Location updates to continue in the background. iOS shows its location indicator. fade. requests While Using the App permission, not Always. After an acknowledged Stop, location updates continue in the foreground until a fresh real fix or 45 seconds, then stop. These execution and recovery fixes stay in memory and are not added to diagnostic uploads or persisted as a location log.</p>
+<p>VPN lifecycle state stores whether fade. requested a connection, whether location restoration remains unconfirmed, and the stop-confirmation time needed to reject older GPS fixes. It does not store GPS coordinates. This local bookkeeping survives an installer closing the app and is not added to diagnostic uploads. It is cleared as the owned connection and restoration finish.</p>
+<h2>Optional Signing &amp; Renewal</h2>
+<p>When automatic renewal is enabled, fade. checks for due signing work on opening/returning to the app and when Wi-Fi returns while it is open. The network monitor records only Wi-Fi availability in memory; it does not read or store Wi-Fi names, access-point identifiers or a network history. Signing renewal waits on cellular. A due request uses LocalDevVPN and profile installation; new app-version installation remains a separate operation.</p>
+<p>When you choose Apple Account sign-in in fade., its native signing library uses your email, password and verification response for Apple authentication. The password is not saved by fade. The Apple-issued session, including account/team details and its token, is stored in a non-synchronizing, device-only Keychain item accessible after the first unlock. Sign Out removes that session.</p>
+<p>Device-verification data for Apple sign-in is obtained from the external anisette service <a href="https://ani.iloader.app">ani.iloader.app</a>, the default of the bundled isideload library. That service is separate from fade. and receives the device-verification requests; fade.’s code does not pass it your Apple Account email or password. Apple receives developer-portal requests needed for profiles and signing. This optional flow is not an Apple-operated fade. service.</p>
+<p>Signing keys, certificates and device-verification state are stored in protected, backup-excluded local Application Support storage. They are separate from the Keychain session and may remain after Sign Out. The renewal journal stores profile identity/expiry and attempt metadata, not your password or session token. Downloaded updates and temporary signing copies are removed when the operation returns. None of this signing state is added to fade.’s diagnostic uploads. The paired iPhone’s local installation services receive the signed app or profile through LocalDevVPN.</p>
+<h2>Direct installation</h2>
+<p>siboot in a-Shell mini handles initial Apple Account sign-in, signing and installation. fade. handles its own optional signing, renewal and updates afterwards. They are independent projects with their own behavior and policies. The fade. website does not collect your Apple Account password, pairing code or signing key. Enter credentials only in the setup tools running on your phone.</p>
+<p>The default setup runs siboot inside a-Shell mini and installs the fade. IPA as a custom app. No separate app store is required. The setup command runs a script from this site, which downloads the installer package from the linked upstream GitHub repository and the fade. IPA from its GitHub release, and checks both before use.</p>
+<h2>Questions and changes</h2>
+<p>Open a <a href="https://github.com/immafade/Fade/issues/new/choose">GitHub issue</a> without including private account or pairing information. A future release with additional network services must describe them separately.</p>
+<p><a href="./">← Back to the installation guide</a></p>
+</main>
+<footer><span>fade. · Development preview</span><a href="NOTICES.md">Third-party notices</a></footer>
+</body></html>

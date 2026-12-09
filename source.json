@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "fade.",
+  "identifier": "app.fade.source",
+  "sourceURL": "https://immafade.github.io/Fade/source.json",
+  "subtitle": "iPhone location simulation · development preview",
+  "description": "Official fade. source for existing compatible installers. Default setup installs fade. directly with siboot; signing renewal and later updates run inside fade. Existing installer integrations remain optional recovery paths.",
+  "website": "https://immafade.github.io/Fade/",
+  "iconURL": "https://immafade.github.io/Fade/app-icon.png",
+  "tintColor": "00847C",
+  "apps": [
+    {
+      "name": "fade.",
+      "bundleIdentifier": "app.immafade.fade",
+      "developerName": "fade.",
+      "subtitle": "Development preview · iOS 27+",
+      "localizedDescription": "fade. provides fixed locations, routes, joystick movement, trip progress/ETA, mode-capped speed, dark mode and ten languages. Includes managed LocalDevVPN connections, experimental signing/renewal and internal updates, plus SideStore fallback. Updates preserve existing data. The optional shortcut unlock checkpoint showed no prompt in the reported locked test; use unlocked refresh for now.",
+      "iconURL": "https://immafade.github.io/Fade/app-icon.png",
+      "tintColor": "00847C",
+      "versions": [
+        {
+          "version": "0.1.25",
+          "buildVersion": "28",
+          "date": "2026-12-09T20:15:39Z",
+          "localizedDescription": "Each genuine Wi-Fi opening now refreshes signing automatically, without waiting for the next scheduled check. Renew Now supports back-to-back checks. Last Checked confirms fresh installed-profile evidence; unchanged Apple expiry is shown as Signing is current, while Renewed requires a real extension. LocalDevVPN enable and cleanup returns do not trigger duplicate requests. Failure/verification backoff, account/pairing/idle guards and cellular deferral remain. Guide 40 explains the change. Effective Apple renewal and physical VPN handoff still need an iPhone check.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.25-build28/fade.-0.1.25-unsigned.ipa",
+          "size": 6663528,
+          "sha256": "c15c42a4fbabd65a3ad6eccf14ce77aeaca900b4eead0b81d2a0ee648fdb4e59"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "fade. uses the local network to securely pair with and control this iPhone through LocalDevVPN.",
+          "NSLocationWhenInUseUsageDescription": "fade. uses your location to show and recenter on your real position after a location session stops."
+        }
+      }
+    }
+  ],
+  "news": []
+}
