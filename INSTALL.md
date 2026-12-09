@@ -77,6 +77,8 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 `https://github.com/immafade/Fade/releases/download/v0.1.26-build29/fade.-0.1.26-unsigned.ipa`
 
+**Asked to use an App ID:** tap **Install**. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
+
 **Update or renewal fails:** check Wi-Fi and LocalDevVPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
 **Location will not start:** connect LocalDevVPN. Open Settings → Connection Health and follow the repair steps. Do not delete the app.
