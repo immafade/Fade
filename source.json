@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.41",
+          "buildVersion": "44",
+          "date": "2026-12-10T07:56:26Z",
+          "localizedDescription": "Holding at a place you picked shows one marker instead of two on top of each other.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.41-build44/fade.-0.1.41-unsigned.ipa",
+          "size": 7154671,
+          "sha256": "bfbd807d35411a5c1f6519daeebe5b0f3ae3818817f517f84cd44869e428e305"
+        },
+        {
           "version": "0.1.40",
           "buildVersion": "43",
           "date": "2026-12-10T07:36:01Z",
