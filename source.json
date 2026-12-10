@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.42",
+          "buildVersion": "45",
+          "date": "2026-12-10T16:33:43Z",
+          "localizedDescription": "A schedule with an end time goes back to your real location on time, even while your iPhone is locked.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.42-build45/fade.-0.1.42-unsigned.ipa",
+          "size": 7155438,
+          "sha256": "429e62906f0f5cc9738ed70817cf55caa9102733e1cc21f22bd1f6ff325e17b7"
+        },
+        {
           "version": "0.1.41",
           "buildVersion": "44",
           "date": "2026-12-10T07:56:26Z",
