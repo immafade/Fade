@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.31",
+          "buildVersion": "34",
+          "date": "2026-12-10T03:19:14Z",
+          "localizedDescription": "fade. uses sing-box MT first whenever it is installed, instead of opening LocalDevVPN.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.31-build34/fade.-0.1.31-unsigned.ipa",
+          "size": 7122895,
+          "sha256": "956b3d8b0c671d05b56aaf886d6490df849c6f2281ce31a4c5d270b6aaf33912"
+        },
+        {
           "version": "0.1.30",
           "buildVersion": "33",
           "date": "2026-12-10T01:36:07Z",
