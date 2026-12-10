@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.37",
+          "buildVersion": "40",
+          "date": "2026-12-10T06:16:29Z",
+          "localizedDescription": "fade. renews its signing on its own while it holds a place, on Wi-Fi. On iOS 27, Set Up Automatic Start shows the steps for the new Shortcuts app.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.37-build40/fade.-0.1.37-unsigned.ipa",
+          "size": 7131285,
+          "sha256": "1c73fa982cfbac7041b0333a0abab2c683873a12f7164f57b53e12e6837b5b71"
+        },
+        {
           "version": "0.1.36",
           "buildVersion": "39",
           "date": "2026-12-10T05:48:19Z",
