@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.46",
+          "buildVersion": "49",
+          "date": "2026-12-10T21:54:13Z",
+          "localizedDescription": "If your Apple Account has no room for another signing certificate, fade. lets you remove one and finishes the update.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.46-build49/fade.-0.1.46-unsigned.ipa",
+          "size": 8809382,
+          "sha256": "66020aab34aeaf5c893898813c4091d9d0e99d7c78dd88c32cb1e78a91068238"
+        },
+        {
           "version": "0.1.45",
           "buildVersion": "48",
           "date": "2026-12-10T21:22:11Z",
