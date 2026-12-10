@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.44",
+          "buildVersion": "47",
+          "date": "2026-12-10T18:42:16Z",
+          "localizedDescription": "Tapping the map drops the pin straight away. A double tap still zooms in.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.44-build47/fade.-0.1.44-unsigned.ipa",
+          "size": 7161662,
+          "sha256": "5b2ae473b07c05c0d40c0cf3371d0e25e8d645ff3bc2e99bc393b796a7854ad0"
+        },
+        {
           "version": "0.1.43",
           "buildVersion": "46",
           "date": "2026-12-10T18:13:10Z",
