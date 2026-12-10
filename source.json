@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.47",
+          "buildVersion": "50",
+          "date": "2026-12-10T22:09:58Z",
+          "localizedDescription": "The welcome screens are gone. A new install opens Device Setup right away.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.47-build50/fade.-0.1.47-unsigned.ipa",
+          "size": 8787585,
+          "sha256": "49e27144aba8a0b8305b73bfbaf497af9f0971c2f73a5bbfe7cce6df4e42723b"
+        },
+        {
           "version": "0.1.46",
           "buildVersion": "49",
           "date": "2026-12-10T21:54:13Z",
