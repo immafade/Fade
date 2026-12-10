@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.36",
+          "buildVersion": "39",
+          "date": "2026-12-10T05:48:19Z",
+          "localizedDescription": "When your schedules automation runs, it now also renews fade.'s signing if it's due.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.36-build39/fade.-0.1.36-unsigned.ipa",
+          "size": 7121653,
+          "sha256": "79225bc682f2b9686f861469f3a1855ff85b8b83a8ff2a02aa272be0c1067c1f"
+        },
+        {
           "version": "0.1.35",
           "buildVersion": "38",
           "date": "2026-12-10T05:20:37Z",
