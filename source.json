@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.30",
+          "buildVersion": "33",
+          "date": "2026-12-10T01:36:07Z",
+          "localizedDescription": "In-app updates also clear fade.'s certificates from before its rename when Apple's limit is reached.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.30-build33/fade.-0.1.30-unsigned.ipa",
+          "size": 7124625,
+          "sha256": "51c841af8bffd3164d26ed87c8a258c983eda973096d3547b716127712f9507f"
+        },
+        {
           "version": "0.1.29",
           "buildVersion": "32",
           "date": "2026-12-10T01:23:05Z",
