@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.40",
+          "buildVersion": "43",
+          "date": "2026-12-10T07:36:01Z",
+          "localizedDescription": "During a route the map follows the moving location, and follows again a few seconds after you move the map. The badge on Settings → Updates stays after reopening fade.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.40-build43/fade.-0.1.40-unsigned.ipa",
+          "size": 7153272,
+          "sha256": "3e36e29448dc0a2cdc1cbd9cca473d695451234517f541b3724eafe3d2bd88e0"
+        },
+        {
           "version": "0.1.39",
           "buildVersion": "42",
           "date": "2026-12-10T07:16:30Z",
