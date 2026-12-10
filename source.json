@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.39",
+          "buildVersion": "42",
+          "date": "2026-12-10T07:16:30Z",
+          "localizedDescription": "Every page inside Settings now looks like the main Settings page, and the install guide matches the app.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.39-build42/fade.-0.1.39-unsigned.ipa",
+          "size": 7148132,
+          "sha256": "14b20c473a1f170901f917350385b297f6279ad5e7de5b41862700f956c6df8f"
+        },
+        {
           "version": "0.1.38",
           "buildVersion": "41",
           "date": "2026-12-10T06:29:50Z",
