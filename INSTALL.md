@@ -11,9 +11,15 @@ Open **fade. → Settings → Updates → Check for Updates → Install Update**
 ## 1. Get two apps
 
 - [a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)
-- [LocalDevVPN](https://apps.apple.com/app/localdevvpn/id6755608044)
+- [sing-box MT](https://apps.apple.com/app/sing-box-mt/id6785326793)
 
-Open LocalDevVPN and tap **Connect**. Tap **Allow** if asked. Stay on Wi-Fi.
+Then set up the VPN:
+
+1. On this iPhone, tap [Add fade Profile](sing-box://import-remote-profile?url=https%3A%2F%2Fimmafade.github.io%2FFade%2Fsing-box-fade.json#fade). sing-box MT opens. Tap **Import**.
+2. Tap **▶** in sing-box MT. Tap **Allow** if asked.
+3. Stay on Wi-Fi.
+
+Already have LocalDevVPN? Keep using it. Open it and tap **Connect** instead.
 
 ## 2. Start the installer
 
@@ -51,7 +57,7 @@ Open fade. on Wi-Fi every few days so it does not expire.
 
 1. Tap **Stop & Restore** if a location is running.
 2. Open **Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi.
-3. Afterwards, turn LocalDevVPN off yourself.
+3. Using LocalDevVPN? Turn it off yourself afterwards.
 
 ## Set a place or take a route
 
@@ -59,7 +65,7 @@ Open fade. on Wi-Fi every few days so it does not expire.
 2. Tap **Set Location**, or **Walk, Drive or Cycle** then **Start**.
 3. When finished, tap **Stop & Restore** and wait until your real location is back.
 
-Keep LocalDevVPN connected until then.
+Keep the VPN on until then.
 
 ## Starting on 4G or 5G
 
@@ -71,7 +77,7 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 ## If you get stuck
 
-**Developer Mode:** open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then connect LocalDevVPN and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
+**Developer Mode:** open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then turn the VPN on and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
 
 **No Install fade. button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, then paste the link below and tap **Get**, or tap **Choose an IPA** and pick the file from this kit.
 
@@ -79,11 +85,11 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **Asked to use an App ID:** tap **Install**. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
-**Update or renewal fails:** check Wi-Fi and LocalDevVPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
+**Update or renewal fails:** check Wi-Fi and the VPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**Location will not start:** connect LocalDevVPN. Open Settings → Connection Health and follow the repair steps. Do not delete the app.
+**Location will not start:** open sing-box MT and tap **▶** (or connect LocalDevVPN). Open Settings → Connection Health and follow the repair steps. Do not delete the app.
 
-**Real location is not back:** keep fade. open and LocalDevVPN connected. Tap **Try Again** if shown.
+**Real location is not back:** keep fade. open and the VPN on. Tap **Try Again** if shown.
 
 ## Downloads
 
