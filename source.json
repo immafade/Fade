@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.28",
+          "buildVersion": "31",
+          "date": "2026-12-10T01:09:33Z",
+          "localizedDescription": "In-app updates now clear fade.'s own old signing certificates when Apple's limit is reached. Install this version once with the setup command.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.28-build31/fade.-0.1.28-unsigned.ipa",
+          "size": 7102628,
+          "sha256": "f362f78b1359b2c35a26e0f9145aeaa3c9d854f070b79536f8bcc7a6f3b87dbb"
+        },
+        {
           "version": "0.1.27",
           "buildVersion": "30",
           "date": "2026-12-10T00:12:40Z",
