@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.29",
+          "buildVersion": "32",
+          "date": "2026-12-10T01:23:05Z",
+          "localizedDescription": "LocalDevVPN left the App Store. fade. now works with sing-box MT (free) when LocalDevVPN is not installed. Already have LocalDevVPN? Keep using it.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.29-build32/fade.-0.1.29-unsigned.ipa",
+          "size": 7124579,
+          "sha256": "6bd6c0fe70b2af4d9de94039f5daebd536206f9d0f251142449faf109985b523"
+        },
+        {
           "version": "0.1.28",
           "buildVersion": "31",
           "date": "2026-12-10T01:09:33Z",
