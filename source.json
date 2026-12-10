@@ -19,10 +19,19 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.35",
+          "buildVersion": "38",
+          "date": "2026-12-10T05:20:37Z",
+          "localizedDescription": "Version numbers look like 0.1.35 (38) again, the same in the app and the guide.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.35-build38/fade.-0.1.35-unsigned.ipa",
+          "size": 7122480,
+          "sha256": "576a31fa0d340e38fc69394b4a57a21c6fce25881d955e6d62328f6bf69ecb57"
+        },
+        {
           "version": "0.1.34",
           "buildVersion": "37",
           "date": "2026-12-10T05:04:03Z",
-          "localizedDescription": "The map opens where you are, not at the last place you used. Versions show as 0.1.34.37. The Update with SideStore button is gone: use Install Update.",
+          "localizedDescription": "The map opens where you are, not at the last place you used. The Update with SideStore button is gone: use Install Update.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.34-build37/fade.-0.1.34-unsigned.ipa",
           "size": 7122296,
           "sha256": "5493f6d62769e6da0d9cf1aa6c87cb86ef693d50088b170afdde3964d843170f"
