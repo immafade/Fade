@@ -13,6 +13,10 @@
 # If the IPA can't be fetched or checked, siboot still opens and the guide's
 # Install > Custom .ipa steps apply.
 #
+# siboot checks the VPN with a UDP echo that only LocalDevVPN answers.
+# sing-box MT loops back TCP only, so vpn() also accepts a TCP connection
+# through 10.7.0.1 and makes siboot's VPN steps name sing-box MT.
+#
 # Written within what siboot's install.sh found a-Shell's dash allows: no
 # exit, no cd, no python3 -c, no heredoc; the Python is written with printf
 # and siboot starts on the last line, once dash has read the whole script.
@@ -76,6 +80,81 @@ if [ "$ok" = 1 ]; then
     '    added.append(build)' \
     '' \
     '' \
+    'def vpn(app, main):' \
+    '    """siboot asks whether the VPN is on with a UDP echo, which only' \
+    '    LocalDevVPN answers; sing-box MT loops back TCP alone. A TCP' \
+    '    connection through 10.7.0.1 counts too, and siboot names both apps."""' \
+    '    try:' \
+    '        import socket' \
+    '        from siboot import web' \
+    '        from siboot.device import session' \
+    '    except Exception:' \
+    '        return' \
+    '    q = chr(39)' \
+    '    play = "Open sing-box MT and tap ▶, or connect LocalDevVPN."' \
+    '    words = [("Connect LocalDevVPN", "Turn on the VPN"),' \
+    '             ("Open LocalDevVPN and tap Connect.", play),' \
+    '             ("Checking Wi-Fi and LocalDevVPN", "Checking Wi-Fi and the VPN"),' \
+    '             ("Check LocalDevVPN", "Check the VPN"),' \
+    '             ("2. LocalDevVPN: Connect, on Wi-Fi", "2. VPN on (sing-box MT), on Wi-Fi"),' \
+    '             (q + "LocalDevVPN" + q, q + "VPN" + q)]' \
+    '' \
+    '    def fix(x):' \
+    '        if isinstance(x, bytes):' \
+    '            return fix(x.decode("utf-8")).encode("utf-8")' \
+    '        if isinstance(x, str):' \
+    '            for old, new in words:' \
+    '                x = x.replace(old, new)' \
+    '            return x' \
+    '        if isinstance(x, (list, tuple)):' \
+    '            return type(x)(fix(v) for v in x)' \
+    '        if isinstance(x, dict):' \
+    '            return {k: fix(v) for k, v in x.items()}' \
+    '        return x' \
+    '' \
+    '    echo = session.udp_echo' \
+    '' \
+    '    def reaches(host, data, wait):' \
+    '        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)' \
+    '        s.settimeout(min(wait, 0.6))' \
+    '        try:' \
+    '            s.connect((host, session.PAIRING_PORT))' \
+    '            return True' \
+    '        except OSError:' \
+    '            pass' \
+    '        finally:' \
+    '            s.close()' \
+    '        return echo(host, data, wait)' \
+    '' \
+    '    session.udp_echo = reaches' \
+    '    session.NO_VPN = "The VPN is off. " + play' \
+    '    session.NO_ROUTE = "No connection to this iPhone. Join Wi-Fi and turn on the VPN."' \
+    '' \
+    '    def wrap(owner, name):' \
+    '        original = getattr(owner, name, None)' \
+    '        if original is None:' \
+    '            return' \
+    '' \
+    '        def wrapped(*args, **kw):' \
+    '            return fix(original(*fix(args), **fix(kw)))' \
+    '        setattr(owner, name, wrapped)' \
+    '' \
+    '    for owner, name in ((app.App, "guide"), (app.App, "status"),' \
+    '                        (app.Failure, "__init__"), (main, "checklist")):' \
+    '        wrap(owner, name)' \
+    '    real = web.pkgutil' \
+    '' \
+    '    class Page:' \
+    '        def __getattr__(self, name):' \
+    '            return getattr(real, name)' \
+    '' \
+    '        def get_data(self, package, name):' \
+    '            data = real.get_data(package, name)' \
+    '            return fix(data) if data and name.endswith(".html") else data' \
+    '' \
+    '    web.pkgutil = Page()' \
+    '' \
+    '' \
     'def run():' \
     '    build = os.path.join(work, "siboot.zip")' \
     '    if digest(build) != siboot_sha:' \
@@ -93,6 +172,10 @@ if [ "$ok" = 1 ]; then
     '    print("siboot %s is installed." % version)' \
     '    use(placed)' \
     '    from siboot import app, catalog, main, state' \
+    '    try:' \
+    '        vpn(app, main)' \
+    '    except Exception as e:' \
+    '        print("VPN check unchanged (%s)." % e)' \
     '    ipa = os.path.join(catalog.downloads_dir(), "Custom.ipa")' \
     '    got = os.path.join(work, "fade.ipa")' \
     '    if digest(got) == fade_sha:' \
