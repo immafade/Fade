@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.32",
+          "buildVersion": "35",
+          "date": "2026-12-10T04:06:44Z",
+          "localizedDescription": "The Renew fade. Signing shortcut now works when it starts fade. in the background, and waits for sing-box MT to connect. The guide's Connection Health path is fixed.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.32-build35/fade.-0.1.32-unsigned.ipa",
+          "size": 7125929,
+          "sha256": "c8424af016c8cde7fc8272e639743a16a041c8641977adc94826540a30164bad"
+        },
+        {
           "version": "0.1.31",
           "buildVersion": "34",
           "date": "2026-12-10T03:19:14Z",

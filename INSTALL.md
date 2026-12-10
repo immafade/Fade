@@ -1,6 +1,6 @@
 # Install fade.
 
-Guide 48 · App 0.1.31 (34). [Phone-friendly guide](https://immafade.github.io/Fade/).
+Guide 49 · App 0.1.32 (35). [Phone-friendly guide](https://immafade.github.io/Fade/).
 
 You need an iPhone on iOS 27 or later, Wi-Fi, your Apple Account and your iPhone passcode. This way of installing is still being tested.
 
@@ -81,18 +81,18 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **No Install fade. button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, then paste the link below and tap **Get**, or tap **Choose an IPA** and pick the file from this kit.
 
-`https://github.com/immafade/Fade/releases/download/v0.1.31-build34/fade.-0.1.31-unsigned.ipa`
+`https://github.com/immafade/Fade/releases/download/v0.1.32-build35/fade.-0.1.32-unsigned.ipa`
 
 **Asked to use an App ID:** tap **Install**. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
 **Update or renewal fails:** check Wi-Fi and the VPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**Location will not start:** open sing-box MT and tap **▶** (or connect LocalDevVPN). Open Settings → Connection Health and follow the repair steps. Do not delete the app.
+**Location will not start:** open sing-box MT and tap **▶** (or connect LocalDevVPN). Open Settings → Help & Feedback → Connection Health and follow the repair steps. Do not delete the app.
 
 **Real location is not back:** keep fade. open and the VPN on. Tap **Try Again** if shown.
 
 ## Downloads
 
-[fade. IPA](https://github.com/immafade/Fade/releases/download/v0.1.31-build34/fade.-0.1.31-unsigned.ipa) · [Offline kit, guide 48](https://github.com/immafade/Fade/releases/download/v0.1.31-build34/fade.-install-kit-48.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
+[fade. IPA](https://github.com/immafade/Fade/releases/download/v0.1.32-build35/fade.-0.1.32-unsigned.ipa) · [Offline kit, guide 49](https://github.com/immafade/Fade/releases/download/v0.1.32-build35/fade.-install-kit-49.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
 
 Enter your Apple password only in the installer or in fade., never on a website.
