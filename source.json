@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.27",
+          "buildVersion": "30",
+          "date": "2026-12-10T00:12:40Z",
+          "localizedDescription": "Fixes the map turning solid mint while a route is shown.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.27-build30/fade.-0.1.27-unsigned.ipa",
+          "size": 7099195,
+          "sha256": "855fbd135cb7ede07a3a57a31c419c448578931130e9ca048e995900da17ba81"
+        },
+        {
           "version": "0.1.26",
           "buildVersion": "29",
           "date": "2026-12-09T23:39:59Z",
