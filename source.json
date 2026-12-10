@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.38",
+          "buildVersion": "41",
+          "date": "2026-12-10T06:29:50Z",
+          "localizedDescription": "Opening fade. checks for a new version. While one is waiting, a badge shows on Settings → Updates and on the app icon.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.38-build41/fade.-0.1.38-unsigned.ipa",
+          "size": 7133931,
+          "sha256": "dc033529d398e8a8c42e6d6be7d959cb70922b56b6c478eddab0003bb8cbf0e9"
+        },
+        {
           "version": "0.1.37",
           "buildVersion": "40",
           "date": "2026-12-10T06:16:29Z",
