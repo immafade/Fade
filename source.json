@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.50",
+          "buildVersion": "54",
+          "date": "2026-12-11T06:56:00Z",
+          "localizedDescription": "Test update: the same app as 0.1.50 (53), for trying the in-app update.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.50-build54/fade.-0.1.50-unsigned.ipa",
+          "size": 8805311,
+          "sha256": "881440cd6f00a04c2d0aedfe5a8c70195c89796010ec6a29b6f08cb7ff837038"
+        },
+        {
+          "version": "0.1.50",
           "buildVersion": "53",
           "date": "2026-12-11T06:33:00Z",
           "localizedDescription": "Signing in by text message now works for Apple Accounts with no other Apple devices. The Two-Factor screen only offers ways to get a code that work.",
