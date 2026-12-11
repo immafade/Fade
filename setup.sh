@@ -10,6 +10,10 @@
 # the pinned commit; it is put in place by siboot's own update.place(), as
 # install.sh does. The IPA becomes siboot's downloads/Custom.ipa, selected by
 # siboot's own App.set_custom(), the same call its "Choose an IPA" makes.
+# What siboot installs is a copy with siboot's signing key added inside the
+# app (SharedSigningKey.der): fade. then signs its own updates with the
+# certificate siboot signed it with, so Apple's certificate limit can't stop
+# them. If the key can't be added, the checked IPA is installed as it is.
 # If the IPA can't be fetched or checked, siboot still opens and the guide's
 # Install > Custom .ipa steps apply.
 #
@@ -155,6 +159,34 @@ if [ "$ok" = 1 ]; then
     '    web.pkgutil = Page()' \
     '' \
     '' \
+    'def keyed(ipa, out):' \
+    '    """A copy of the checked IPA with siboot’s signing key inside the app, as' \
+    '    SharedSigningKey.der. fade. then signs its updates with the certificate' \
+    '    siboot signs it with, and needs no room for one of its own."""' \
+    '    try:' \
+    '        import shutil' \
+    '        import zipfile' \
+    '        from siboot import crypto' \
+    '        from siboot.apple import portal' \
+    '        key = crypto.rsa_to_der(portal.load_or_create_key())' \
+    '        with zipfile.ZipFile(ipa) as z:' \
+    '            names = z.namelist()' \
+    '        apps = sorted(set(n.split("/")[1] for n in names if n.startswith("Payload/")' \
+    '                          and n.count("/") >= 2 and n.split("/")[1].endswith(".app")))' \
+    '        if not key or len(apps) != 1:' \
+    '            return ipa' \
+    '        target = "Payload/%s/SharedSigningKey.der" % apps[0]' \
+    '        if target in names:' \
+    '            return ipa' \
+    '        shutil.copyfile(ipa, out)' \
+    '        with zipfile.ZipFile(out, "a") as z:' \
+    '            z.writestr(target, key)' \
+    '        return out' \
+    '    except Exception as e:' \
+    '        print("siboot" + chr(39) + "s key wasn" + chr(39) + "t shared (%s)." % e)' \
+    '        return ipa' \
+    '' \
+    '' \
     'def run():' \
     '    build = os.path.join(work, "siboot.zip")' \
     '    if digest(build) != siboot_sha:' \
@@ -182,11 +214,13 @@ if [ "$ok" = 1 ]; then
     '        os.makedirs(catalog.downloads_dir(), exist_ok=True)' \
     '        os.replace(got, ipa)' \
     '    if digest(ipa) == fade_sha:' \
+    '        chosen = keyed(ipa, os.path.join(catalog.downloads_dir(), "fade.ipa"))' \
+    '' \
     '        class Fade(app.App):' \
     '            def __init__(self):' \
     '                super().__init__()' \
     '                try:' \
-    '                    self.set_custom(ipa)' \
+    '                    self.set_custom(chosen)' \
     '                except Exception as e:' \
     '                    print("fade. isn" + chr(39) + "t selected (%s)." % e)' \
     '                    print("Choose Install > Custom .ipa.")' \
