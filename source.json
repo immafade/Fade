@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.49",
+          "buildVersion": "52",
+          "date": "2026-12-11T05:43:25Z",
+          "localizedDescription": "The joystick map glides instead of jumping when you turn. Errors after an interrupted session are clearer.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.49-build52/fade.-0.1.49-unsigned.ipa",
+          "size": 8798899,
+          "sha256": "4145e8ada11346d1a55199d1c1fffe87fc2cb78fba922b3705440a9bb7a79b7e"
+        },
+        {
           "version": "0.1.48",
           "buildVersion": "51",
           "date": "2026-12-11T05:09:31Z",
