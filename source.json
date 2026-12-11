@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.54",
+          "buildVersion": "58",
+          "date": "2026-12-11T23:00:00Z",
+          "localizedDescription": "A new game-style map for the Video Game theme.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.54-build58/fade.-0.1.54-unsigned.ipa",
+          "size": 8871167,
+          "sha256": "6dd48b212312149fdbdf47f5baba21c5516b9f294228fb53834d023cab179970"
+        },
+        {
           "version": "0.1.53",
           "buildVersion": "57",
           "date": "2026-12-11T21:47:00Z",
