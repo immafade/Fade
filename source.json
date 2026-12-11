@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.52",
+          "buildVersion": "56",
+          "date": "2026-12-11T20:54:00Z",
+          "localizedDescription": "Automatic start setup now shows for everyone with LocalDevVPN.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.52-build56/fade.-0.1.52-unsigned.ipa",
+          "size": 8807181,
+          "sha256": "b7152b83b33fef0e21c9b80731ab55f4da8d9be71744145be99c56d029326646"
+        },
+        {
           "version": "0.1.51",
           "buildVersion": "55",
           "date": "2026-12-11T07:25:00Z",
