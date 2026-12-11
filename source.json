@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.50",
+          "buildVersion": "53",
+          "date": "2026-12-11T06:33:00Z",
+          "localizedDescription": "Signing in by text message now works for Apple Accounts with no other Apple devices. The Two-Factor screen only offers ways to get a code that work.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.50-build53/fade.-0.1.50-unsigned.ipa",
+          "size": 8805310,
+          "sha256": "5771aa48ee456ccd3aa2df84a8ac067052ad9472db5ff124c5e6fd080e3ffbba"
+        },
+        {
           "version": "0.1.49",
           "buildVersion": "52",
           "date": "2026-12-11T05:43:25Z",

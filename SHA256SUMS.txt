@@ -1,2 +1,2 @@
-4145e8ada11346d1a55199d1c1fffe87fc2cb78fba922b3705440a9bb7a79b7e  fade.-0.1.49-unsigned.ipa
-cad0c55b154dad410b1ac31561eb7f15049202a5177b2fc50bbd4d74bde6fbfb  fade.-install-kit-66.zip
+5771aa48ee456ccd3aa2df84a8ac067052ad9472db5ff124c5e6fd080e3ffbba  fade.-0.1.50-unsigned.ipa
+1fed6c68559f9326aa077cbc3d1eaf55e32e04fc236374b3a1165827248fbfa2  fade.-install-kit-67.zip
