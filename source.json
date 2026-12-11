@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.51",
+          "buildVersion": "55",
+          "date": "2026-12-11T07:25:00Z",
+          "localizedDescription": "If Fade for Mac installed fade. and an update stops at Apple's certificate limit, fade. now says to install again from Fade for Mac instead of using a-Shell mini.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.51-build55/fade.-0.1.51-unsigned.ipa",
+          "size": 8806340,
+          "sha256": "545eb8bef28f3d755d8880d758a1f2c455e3f90ffa264f1d22fa16469a9bc0f0"
+        },
+        {
           "version": "0.1.50",
           "buildVersion": "54",
           "date": "2026-12-11T06:56:00Z",
