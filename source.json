@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.48",
+          "buildVersion": "51",
+          "date": "2026-12-11T05:09:31Z",
+          "localizedDescription": "Updates can use the certificate of the app that installed fade., so they no longer need room for a new one.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.48-build51/fade.-0.1.48-unsigned.ipa",
+          "size": 8791762,
+          "sha256": "04db5499a9d88124b66a7f53d596c8911938be4edd39e1d8174a60d18cba5552"
+        },
+        {
           "version": "0.1.47",
           "buildVersion": "50",
           "date": "2026-12-10T22:09:58Z",
