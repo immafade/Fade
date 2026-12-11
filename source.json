@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.53",
+          "buildVersion": "57",
+          "date": "2026-12-11T21:47:00Z",
+          "localizedDescription": "A green Ready status, Route is back, and new themes.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.53-build57/fade.-0.1.53-unsigned.ipa",
+          "size": 8821463,
+          "sha256": "6ec806b3f3470fc8750e88fa203bb36a5f07c3e9b06475d0cad15905d117ffdc"
+        },
+        {
           "version": "0.1.52",
           "buildVersion": "56",
           "date": "2026-12-11T20:54:00Z",
