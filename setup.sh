@@ -1,9 +1,9 @@
 #!/bin/sh
-# fade. setup for a-Shell mini (or a-Shell). Paste there and press Return:
+# FADE setup for a-Shell mini (or a-Shell). Paste there and press Return:
 #   curl -fsSL https://immafade.github.io/Fade/setup.sh | sh
 #
-# Installs the pinned siboot build, downloads the fade. IPA, and opens siboot
-# with fade. already selected, so its page shows "Install fade.".
+# Installs the pinned siboot build, downloads the FADE IPA, and opens siboot
+# with FADE already selected, so its page shows "Install FADE".
 #
 # Both downloads are checked against the SHA-256 values below before anything
 # in them is used. siboot.zip is the build siboot's own install.sh carries at
@@ -11,7 +11,7 @@
 # install.sh does. The IPA becomes siboot's downloads/Custom.ipa, selected by
 # siboot's own App.set_custom(), the same call its "Choose an IPA" makes.
 # What siboot installs is a copy with siboot's signing key added inside the
-# app (SharedSigningKey.der): fade. then signs its own updates with the
+# app (SharedSigningKey.der): FADE then signs its own updates with the
 # certificate siboot signed it with, so Apple's certificate limit can't stop
 # them. If the key can't be added, the checked IPA is installed as it is.
 # If the IPA can't be fetched or checked, siboot still opens and the guide's
@@ -161,7 +161,7 @@ if [ "$ok" = 1 ]; then
     '' \
     'def keyed(ipa, out):' \
     '    """A copy of the checked IPA with siboot’s signing key inside the app, as' \
-    '    SharedSigningKey.der. fade. then signs its updates with the certificate' \
+    '    SharedSigningKey.der. FADE then signs its updates with the certificate' \
     '    siboot signs it with, and needs no room for one of its own."""' \
     '    try:' \
     '        import shutil' \
@@ -222,12 +222,12 @@ if [ "$ok" = 1 ]; then
     '                try:' \
     '                    self.set_custom(chosen)' \
     '                except Exception as e:' \
-    '                    print("fade. isn" + chr(39) + "t selected (%s)." % e)' \
+    '                    print("FADE isn" + chr(39) + "t selected (%s)." % e)' \
     '                    print("Choose Install > Custom .ipa.")' \
     '        app.App = Fade' \
-    '        print("fade. is ready: tap Install fade.")' \
+    '        print("FADE is ready: tap Install FADE")' \
     '    else:' \
-    '        print("Couldn" + chr(39) + "t download fade. In siboot,")' \
+    '        print("Couldn" + chr(39) + "t download FADE. In siboot,")' \
     '        print("choose Install > Custom .ipa and")' \
     '        print("paste the link from the guide.")' \
     '    print("")' \
@@ -250,7 +250,7 @@ if [ "$ok" = 1 ]; then
     > "$WORK/open.py"
   echo "Downloading siboot 2.1.0..."
   curl -fsSL --connect-timeout 20 -o "$WORK/siboot.zip" "$SIBOOT_URL"
-  echo "Downloading fade. ..."
+  echo "Downloading FADE ..."
   curl -fsSL --connect-timeout 20 -o "$WORK/fade.ipa" "$FADE_URL"
 fi
 if [ "$ok" = 1 ]; then

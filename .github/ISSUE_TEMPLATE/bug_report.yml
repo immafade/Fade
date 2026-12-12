@@ -1,11 +1,11 @@
 name: Bug report
-description: Report a fade. problem
+description: Report a FADE problem
 title: "[Bug] "
 body:
   - type: input
     id: app-version
     attributes:
-      label: fade. version and build
+      label: FADE version and build
     validations:
       required: true
   - type: input
