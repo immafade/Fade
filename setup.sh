@@ -14,6 +14,9 @@
 # app (SharedSigningKey.der): FADE then signs its own updates with the
 # certificate siboot signed it with, so Apple's certificate limit can't stop
 # them. If the key can't be added, the checked IPA is installed as it is.
+# A buyer's setup line comes from the key server, which fills in
+# FADE_ACCESS_KEY: that key goes inside the app too (AccessKey.txt), so FADE
+# gets its updates with it. This public copy leaves it empty.
 # If the IPA can't be fetched or checked, siboot still opens and the guide's
 # Install > Custom .ipa steps apply.
 #
@@ -31,6 +34,7 @@ SIBOOT_SHA256=6f696923727d3318984f2ee0fa9cc7e740f0f5f236e7f9ae34a75fd1739b7abe
 SIBOOT_URL=https://raw.githubusercontent.com/FrizzleM/siboot/$SIBOOT_COMMIT/ashell/bin/siboot.zip
 FADE_URL=https://github.com/immafade/Fade/releases/download/v0.1.56-build60/fade.-0.1.56-unsigned.ipa
 FADE_SHA256=0807b7bb0ca73ed8def8bddeffb24b9cf6ce71668dfb8adc217f76dd62ef7b10
+FADE_ACCESS_KEY=
 
 DOCS="$HOME/Documents"
 WORK="$DOCS/.siboot/fade-setup"
@@ -55,6 +59,7 @@ if [ "$ok" = 1 ]; then
     'import sys' \
     '' \
     'work, siboot_sha, fade_sha = sys.argv[1:4]' \
+    'access = sys.argv[4] if len(sys.argv) > 4 else ""' \
     'added = []' \
     '' \
     '' \
@@ -161,29 +166,40 @@ if [ "$ok" = 1 ]; then
     '' \
     'def keyed(ipa, out):' \
     '    """A copy of the checked IPA with siboot’s signing key inside the app, as' \
-    '    SharedSigningKey.der. FADE then signs its updates with the certificate' \
-    '    siboot signs it with, and needs no room for one of its own."""' \
+    '    SharedSigningKey.der, and the buyer’s FADE key as AccessKey.txt. FADE' \
+    '    then signs its updates with the certificate siboot signs it with, needs' \
+    '    no room for one of its own, and gets its updates with that key."""' \
+    '    extra = {}' \
     '    try:' \
-    '        import shutil' \
-    '        import zipfile' \
     '        from siboot import crypto' \
     '        from siboot.apple import portal' \
     '        key = crypto.rsa_to_der(portal.load_or_create_key())' \
+    '        if key:' \
+    '            extra["SharedSigningKey.der"] = key' \
+    '    except Exception as e:' \
+    '        print("siboot" + chr(39) + "s key wasn" + chr(39) + "t shared (%s)." % e)' \
+    '    if access:' \
+    '        extra["AccessKey.txt"] = access.encode()' \
+    '    try:' \
+    '        import shutil' \
+    '        import zipfile' \
     '        with zipfile.ZipFile(ipa) as z:' \
     '            names = z.namelist()' \
     '        apps = sorted(set(n.split("/")[1] for n in names if n.startswith("Payload/")' \
     '                          and n.count("/") >= 2 and n.split("/")[1].endswith(".app")))' \
-    '        if not key or len(apps) != 1:' \
+    '        if len(apps) != 1:' \
     '            return ipa' \
-    '        target = "Payload/%s/SharedSigningKey.der" % apps[0]' \
-    '        if target in names:' \
+    '        added = {"Payload/%s/%s" % (apps[0], k): v for k, v in extra.items()}' \
+    '        added = {k: v for k, v in added.items() if k not in names}' \
+    '        if not added:' \
     '            return ipa' \
     '        shutil.copyfile(ipa, out)' \
     '        with zipfile.ZipFile(out, "a") as z:' \
-    '            z.writestr(target, key)' \
+    '            for name in sorted(added):' \
+    '                z.writestr(name, added[name])' \
     '        return out' \
     '    except Exception as e:' \
-    '        print("siboot" + chr(39) + "s key wasn" + chr(39) + "t shared (%s)." % e)' \
+    '        print("FADE wasn" + chr(39) + "t prepared (%s)." % e)' \
     '        return ipa' \
     '' \
     '' \
@@ -254,5 +270,5 @@ if [ "$ok" = 1 ]; then
   curl -fsSL --connect-timeout 20 -o "$WORK/fade.ipa" "$FADE_URL"
 fi
 if [ "$ok" = 1 ]; then
-  python3 "$WORK/open.py" "$WORK" "$SIBOOT_SHA256" "$FADE_SHA256"
+  python3 "$WORK/open.py" "$WORK" "$SIBOOT_SHA256" "$FADE_SHA256" "$FADE_ACCESS_KEY"
 fi
