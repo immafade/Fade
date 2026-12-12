@@ -11,9 +11,17 @@ Open **fade. → Settings → Updates → Check for Updates → Install Update**
 ## 1. Get two apps
 
 - [a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)
-- LocalDevVPN. It's no longer in the App Store, so it must already be on your iPhone.
+- [Karing](https://apps.apple.com/app/karing/id6472431552)
 
-Open LocalDevVPN and tap **Connect**. Tap **Allow** if asked. Stay on Wi-Fi.
+Then set up the VPN:
+
+1. Open Karing. Skip any profile or server steps.
+2. Tap **Settings → TUN**. In **Loopback Address**, type **10.7.0.1**. Type it even if it already shows in grey.
+3. In Karing's **Settings**, turn on **Always-on Connection**.
+4. Go back to Karing's home screen and tap the connect button. Tap **Allow** if asked.
+5. Stay on Wi-Fi.
+
+Already have LocalDevVPN? Keep using it. Open it and tap **Connect** instead.
 
 ## 2. Start the installer
 
@@ -42,7 +50,7 @@ Instead of steps 1 to 3, you can use Fade for Mac. It needs macOS 26.
 5. In Fade, click **↓** next to your iPhone in the sidebar.
 6. Sign in with your Apple Account, click **Install** and enter the code Apple sends. Keep the iPhone unlocked.
 7. On the iPhone, open **Settings → General → VPN & Device Management** and trust your Apple Account.
-8. Open LocalDevVPN and tap **Connect**. LocalDevVPN must already be on the iPhone.
+8. Get Karing and set it up as in "1. Get two apps", then turn it on. Already have LocalDevVPN? Connect it instead.
 
 ## 4. Pair your iPhone
 
@@ -64,7 +72,7 @@ Open fade. on Wi-Fi every few days so it does not expire.
 
 1. Tap **Stop & Restore** if a location is running.
 2. Open **Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi.
-3. Turn LocalDevVPN off yourself afterwards.
+3. Using LocalDevVPN? Turn it off yourself afterwards.
 
 ## Set a place or take a route
 
@@ -92,9 +100,9 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **Asked to use an App ID:** tap **Install**. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
-**Update or renewal fails:** check Wi-Fi and LocalDevVPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
+**Update or renewal fails:** check Wi-Fi and the VPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**Location will not start:** open LocalDevVPN and tap **Connect**. Open Settings → Help & Feedback → Connection Health and follow the repair steps. Do not delete the app.
+**Location will not start:** open Karing and turn it on (or connect LocalDevVPN). In Karing, check **Settings → TUN → Loopback Address** says 10.7.0.1 in black. Open Settings → Help & Feedback → Connection Health and follow the repair steps. Do not delete the app.
 
 **Real location is not back:** keep fade. open and the VPN on. Tap **Try Again** if shown.
 
