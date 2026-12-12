@@ -20,22 +20,22 @@
   <h1 id="page-title">Install fade.</h1>
   <p class="lede">Three steps on your iPhone.</p>
   <p class="need">You need Wi-Fi, your Apple Account and your iPhone passcode.</p>
-  <div class="ctas"><a class="btn pri" href="#start" data-select-tab="tab-new">Start</a><a class="btn sec" href="#already-installed" data-select-tab="tab-existing">Already installed</a></div>
+  <div class="ctas"><a class="btn pri" href="#start" data-select-tab="tab-new">Start</a><a class="btn sec" href="#with-a-mac" data-select-tab="tab-mac">With a Mac</a><a class="btn sec" href="#already-installed" data-select-tab="tab-existing">Already installed</a></div>
   <p class="preview-note"><strong>Preview.</strong> This way of installing is still being tested. <a href="#help">Stuck?</a></p>
 </section>
 <section class="choice-section" id="start" aria-labelledby="choose-title">
   <h2 id="choose-title">Start here</h2>
   <div class="choice-tabs" role="tablist" aria-label="Installation starting point">
-    <button class="choice-tab" id="tab-new" role="tab" aria-selected="true" aria-controls="path-new" tabindex="0">Starting fresh</button>
+    <button class="choice-tab" id="tab-new" role="tab" aria-selected="true" aria-controls="path-new" tabindex="0">On iPhone</button>
+    <button class="choice-tab" id="tab-mac" role="tab" aria-selected="false" aria-controls="path-mac" tabindex="-1">With a Mac</button>
     <button class="choice-tab" id="tab-existing" role="tab" aria-selected="false" aria-controls="path-existing" tabindex="-1">Already installed</button>
   </div>
-  <noscript><p>Already installed? <a href="#updates">Update inside fade.</a></p></noscript>
+  <noscript><p>Have a Mac? <a href="#with-a-mac">Install with Fade for Mac.</a> Already installed? <a href="#updates">Update inside fade.</a></p></noscript>
   <div id="path-new" class="path-panel" role="tabpanel" aria-labelledby="tab-new">
     <article class="guide-step" id="get-apps"><h3><span class="step-number">1</span> Get two apps</h3><div class="step-content">
-      <div class="app-links"><a class="secondary-button" href="https://apps.apple.com/app/a-shell-mini/id1543537943">Get a-Shell mini ↗</a><a class="secondary-button" href="https://apps.apple.com/app/sing-box-mt/id6785326793">Get sing-box MT ↗</a></div>
-      <p>Then set up the VPN:</p>
-      <ol><li>On this iPhone, tap <a class="secondary-button" href="sing-box://import-remote-profile?url=https%3A%2F%2Fimmafade.github.io%2FFade%2Fsing-box-fade.json#fade">Add fade Profile</a>. sing-box MT opens. Tap <strong>Import</strong>.</li><li>Tap <strong>▶</strong> in sing-box MT. Tap <strong>Allow</strong> if asked.</li><li>Stay on Wi-Fi.</li></ol>
-      <p>Already have LocalDevVPN? Keep using it. Open it and tap <strong>Connect</strong> instead.</p>
+      <div class="app-links"><a class="secondary-button" href="https://apps.apple.com/app/a-shell-mini/id1543537943">Get a-Shell mini ↗</a></div>
+      <p>You also need <strong>LocalDevVPN</strong>. It's no longer in the App Store, so it must already be on your iPhone.</p>
+      <p>Open LocalDevVPN and tap <strong>Connect</strong>. Tap <strong>Allow</strong> if asked. Stay on Wi-Fi.</p>
     </div></article>
     <article class="guide-step" id="setup-ashell"><h3><span class="step-number">2</span> Start the installer</h3><div class="step-content">
       <p>Tap the button. Open <strong>a-Shell mini</strong>, paste, and press <strong>Return</strong>.</p>
@@ -46,6 +46,19 @@
     <article class="guide-step" id="install"><h3><span class="step-number">3</span> Install fade.</h3><div class="step-content">
       <ol><li>Tap <strong>Install fade.</strong></li><li>Leave the small video playing.</li><li>When asked, open <strong>Settings → Privacy &amp; Security → Developer Mode → Pair with siboot</strong>. Enter your passcode and the code shown.</li><li>Go back to <strong>a-Shell mini</strong> and sign in with your Apple Account.</li><li>Keep a-Shell mini open until it finishes.</li></ol>
       <p class="step-hint">Version 0.1.56 (60) · <a href="#help-install">No Install fade. button?</a> · <a href="#help-developer">Developer Mode help</a></p>
+    </div></article>
+  </div>
+  <div id="path-mac" class="path-panel" role="tabpanel" aria-labelledby="tab-mac" hidden>
+    <article class="guide-step" id="with-a-mac"><h3><span class="step-number">1</span> Get Fade for Mac</h3><div class="step-content">
+      <div class="app-links"><a class="secondary-button" href="https://github.com/immafade/Fade-for-Mac/releases/latest/download/Fade.dmg">Download Fade for Mac ↗</a></div>
+      <ol><li>Open <strong>Fade.dmg</strong> and drag Fade to <strong>Applications</strong>. It needs macOS 26.</li><li>Open Fade. If macOS can't check it, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li></ol>
+    </div></article>
+    <article class="guide-step" id="mac-connect"><h3><span class="step-number">2</span> Connect your iPhone</h3><div class="step-content">
+      <ol><li>Plug the iPhone into the Mac. Unlock it and tap <strong>Trust</strong>.</li><li>On the iPhone, turn on <strong>Settings → Privacy &amp; Security → Developer Mode</strong> and let it restart.</li></ol>
+      <p>You also need <strong>LocalDevVPN</strong> on the iPhone. It's no longer in the App Store, so it must already be there.</p>
+    </div></article>
+    <article class="guide-step" id="mac-install"><h3><span class="step-number">3</span> Install fade.</h3><div class="step-content">
+      <ol><li>In Fade, click <strong>↓</strong> next to your iPhone in the sidebar.</li><li>Sign in with your Apple Account, click <strong>Install</strong> and enter the code Apple sends. Keep the iPhone unlocked.</li><li>On the iPhone, open <strong>Settings → General → VPN &amp; Device Management</strong> and trust your Apple Account.</li><li>Open LocalDevVPN and tap <strong>Connect</strong>. Then pair your iPhone below.</li></ol>
     </div></article>
   </div>
   <div id="path-existing" class="path-panel" role="tabpanel" aria-labelledby="tab-existing" hidden>
@@ -64,7 +77,7 @@
 </section>
 <section class="guide-section" id="updates" aria-labelledby="updates-title">
   <div class="sec-head"><span class="sec-icon update" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span><h2 id="updates-title">Update fade.</h2></div>
-  <ol><li>Tap <strong>Stop &amp; Restore</strong> if a location is running.</li><li>Open <strong>Settings → Updates → Check for Updates → Install Update</strong>. Stay on Wi-Fi.</li><li>Using LocalDevVPN? Turn it off yourself afterwards.</li></ol>
+  <ol><li>Tap <strong>Stop &amp; Restore</strong> if a location is running.</li><li>Open <strong>Settings → Updates → Check for Updates → Install Update</strong>. Stay on Wi-Fi.</li><li>Turn LocalDevVPN off yourself afterwards.</li></ol>
 </section>
 <section class="guide-section" id="use" aria-labelledby="use-title">
   <div class="sec-head"><span class="sec-icon use" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4 4 10.5l7 2.5 2.5 7z"/></svg></span><h2 id="use-title">Set a place or take a route</h2></div>
@@ -79,8 +92,8 @@
     <button class="secondary-button" type="button" data-copy-kind="link" data-copy-source="fade-download-url" data-copy-target="the installer’s link field" data-copy="https://github.com/immafade/Fade/releases/download/v0.1.56-build60/fade.-0.1.56-unsigned.ipa"><span class="copy-label">Copy fade. download link</span></button>
     <div id="fade-download-url" class="copy-source" hidden><code>https://github.com/immafade/Fade/releases/download/v0.1.56-build60/fade.-0.1.56-unsigned.ipa</code></div></details>
   <details class="trouble" id="help-appid"><summary>Asked to use an App ID</summary><p>Tap <strong>Install</strong>. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one.</p><p>No App IDs left? Wait for the date shown, or use another Apple Account.</p></details>
-  <details class="trouble" id="help-signing"><summary>Update or renewal fails</summary><p>Check Wi-Fi and the VPN are on. Tap Stop &amp; Restore first. Sign in with the same Apple Account.</p><p>Still failing? Paste the setup command into a-Shell mini again and tap <strong>Install fade.</strong></p><p><strong>Do not delete fade.</strong> You would lose your saved places. Do not revoke certificates or delete other apps.</p></details>
-  <details class="trouble" id="help-pairing"><summary>Location will not start</summary><p>Open sing-box MT and tap <strong>▶</strong> (or connect LocalDevVPN). Open <strong>Settings → Help &amp; Feedback → Connection Health</strong> and follow the repair steps. Do not delete the app.</p></details>
+  <details class="trouble" id="help-signing"><summary>Update or renewal fails</summary><p>Check Wi-Fi and LocalDevVPN are on. Tap Stop &amp; Restore first. Sign in with the same Apple Account.</p><p>Still failing? Paste the setup command into a-Shell mini again and tap <strong>Install fade.</strong></p><p><strong>Do not delete fade.</strong> You would lose your saved places. Do not revoke certificates or delete other apps.</p></details>
+  <details class="trouble" id="help-pairing"><summary>Location will not start</summary><p>Open LocalDevVPN and tap <strong>Connect</strong>. Open <strong>Settings → Help &amp; Feedback → Connection Health</strong> and follow the repair steps. Do not delete the app.</p></details>
   <details class="trouble" id="help-restore"><summary>Real location is not back</summary><p>Keep fade. open and the VPN on. Tap <strong>Try Again</strong> if shown.</p></details>
 </section>
 </main>

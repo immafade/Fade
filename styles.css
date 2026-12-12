@@ -145,8 +145,8 @@ footer p{justify-self:end}
   .lede{font-size:18px}
   .ctas .btn{flex:1 1 140px}
   .choice-section{grid-template-columns:minmax(0,1fr);padding:8px 20px 0}
-  .choice-tabs{justify-self:start;margin-top:14px;max-width:100%}
-  .choice-tab{padding:0 14px}
+  .choice-tabs{justify-self:stretch;margin-top:14px;max-width:100%}
+  .choice-tab{flex:1 1 0;min-width:0;padding:0 8px;white-space:normal;line-height:1.15}
   .path-panel{border-radius:22px}
   .guide-step{padding:22px 18px}
   .guide-step h3{font-size:19px;gap:12px}

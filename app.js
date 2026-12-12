@@ -62,6 +62,10 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
 
 function applyStartingPoint() {
   if (['#already-installed', '#have-sidestore'].includes(location.hash)) selectTab(document.getElementById('tab-existing'));
+  if (['#with-a-mac', '#mac'].includes(location.hash)) {
+    selectTab(document.getElementById('tab-mac'));
+    document.getElementById('start').scrollIntoView();
+  }
 }
 window.addEventListener('hashchange', applyStartingPoint);
 applyStartingPoint();

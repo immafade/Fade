@@ -11,15 +11,9 @@ Open **fade. → Settings → Updates → Check for Updates → Install Update**
 ## 1. Get two apps
 
 - [a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)
-- [sing-box MT](https://apps.apple.com/app/sing-box-mt/id6785326793)
+- LocalDevVPN. It's no longer in the App Store, so it must already be on your iPhone.
 
-Then set up the VPN:
-
-1. On this iPhone, tap [Add fade Profile](sing-box://import-remote-profile?url=https%3A%2F%2Fimmafade.github.io%2FFade%2Fsing-box-fade.json#fade). sing-box MT opens. Tap **Import**.
-2. Tap **▶** in sing-box MT. Tap **Allow** if asked.
-3. Stay on Wi-Fi.
-
-Already have LocalDevVPN? Keep using it. Open it and tap **Connect** instead.
+Open LocalDevVPN and tap **Connect**. Tap **Allow** if asked. Stay on Wi-Fi.
 
 ## 2. Start the installer
 
@@ -36,6 +30,19 @@ Tap **Allow** if asked about Local Network. Wait for the installer screen.
 3. When asked, open **Settings → Privacy & Security → Developer Mode → Pair with siboot**. Enter your passcode and the code shown.
 4. Go back to a-Shell mini and sign in with your Apple Account.
 5. Keep a-Shell mini open until it finishes.
+
+## Or install with a Mac
+
+Instead of steps 1 to 3, you can use Fade for Mac. It needs macOS 26.
+
+1. Download [Fade for Mac](https://github.com/immafade/Fade-for-Mac/releases/latest/download/Fade.dmg). Open it and drag Fade to **Applications**.
+2. Open Fade. If macOS can't check it, open **System Settings → Privacy & Security** and click **Open Anyway**.
+3. Plug the iPhone into the Mac. Unlock it and tap **Trust**.
+4. On the iPhone, turn on **Settings → Privacy & Security → Developer Mode** and let it restart.
+5. In Fade, click **↓** next to your iPhone in the sidebar.
+6. Sign in with your Apple Account, click **Install** and enter the code Apple sends. Keep the iPhone unlocked.
+7. On the iPhone, open **Settings → General → VPN & Device Management** and trust your Apple Account.
+8. Open LocalDevVPN and tap **Connect**. LocalDevVPN must already be on the iPhone.
 
 ## 4. Pair your iPhone
 
@@ -57,7 +64,7 @@ Open fade. on Wi-Fi every few days so it does not expire.
 
 1. Tap **Stop & Restore** if a location is running.
 2. Open **Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi.
-3. Using LocalDevVPN? Turn it off yourself afterwards.
+3. Turn LocalDevVPN off yourself afterwards.
 
 ## Set a place or take a route
 
@@ -85,9 +92,9 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **Asked to use an App ID:** tap **Install**. fade. needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
-**Update or renewal fails:** check Wi-Fi and the VPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
+**Update or renewal fails:** check Wi-Fi and LocalDevVPN are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Paste the setup command into a-Shell mini again and tap **Install fade.** Do not delete fade.: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**Location will not start:** open sing-box MT and tap **▶** (or connect LocalDevVPN). Open Settings → Help & Feedback → Connection Health and follow the repair steps. Do not delete the app.
+**Location will not start:** open LocalDevVPN and tap **Connect**. Open Settings → Help & Feedback → Connection Health and follow the repair steps. Do not delete the app.
 
 **Real location is not back:** keep fade. open and the VPN on. Tap **Try Again** if shown.
 
