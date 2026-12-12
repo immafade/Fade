@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.56",
+          "buildVersion": "60",
+          "date": "2026-12-12T12:02:00Z",
+          "localizedDescription": "The Video Game theme has a new sharp, smooth night map.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.56-build60/fade.-0.1.56-unsigned.ipa",
+          "size": 12138880,
+          "sha256": "0807b7bb0ca73ed8def8bddeffb24b9cf6ce71668dfb8adc217f76dd62ef7b10"
+        },
+        {
           "version": "0.1.55",
           "buildVersion": "59",
           "date": "2026-12-12T02:25:00Z",
