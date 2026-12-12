@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.55",
+          "buildVersion": "59",
+          "date": "2026-12-12T02:25:00Z",
+          "localizedDescription": "No more \"still showing the old place\" banner after you stop.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.55-build59/fade.-0.1.55-unsigned.ipa",
+          "size": 8862121,
+          "sha256": "2a35a92f0946629b205bd823ff25b8226b7bb76419c9b3de185e6468d844b01a"
+        },
+        {
           "version": "0.1.54",
           "buildVersion": "58",
           "date": "2026-12-11T23:00:00Z",
