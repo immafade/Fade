@@ -6,4 +6,4 @@ The setup command runs this site's own `setup.sh`. It downloads the siboot 2.1.0
 
 The setup route remains experimental. The app's dependency notices are bundled in the app.
 
-FADE uses `apple-codesign-quick` 0.1.0, licensed LGPL-2.1-or-later and used unchanged. Its source: <https://crates.io/crates/apple-codesign-quick/0.1.0>. To get the files needed to rebuild FADE with a changed copy of that library, ask in the FADE Discord: <https://discord.gg/RHzcnJP6sS>.
+FADE uses `apple-codesign-quick` 0.1.0, licensed LGPL-2.1-or-later and used unchanged. Its source: <https://crates.io/crates/apple-codesign-quick/0.1.0>. To get the files needed to rebuild FADE with a changed copy of that library, ask in the FADE Discord: <https://discord.gg/EPDRWj4UuU>.
