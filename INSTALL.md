@@ -63,8 +63,7 @@ Instead of steps 1 to 3, you can use FADE for Mac. It needs macOS 26.
 ## 5. Keep FADE working
 
 1. Open **Settings → Signing & Renewal**.
-2. Sign in with the same Apple Account you installed with.
-3. Turn on **Renew Automatically**.
+2. Sign in with the same Apple Account you installed with. FADE then renews itself.
 
 Open FADE on Wi-Fi every few days so it does not expire.
 
