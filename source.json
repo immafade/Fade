@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.73",
+          "buildVersion": "79",
+          "date": "2026-12-14T23:23:00Z",
+          "localizedDescription": "FADE now needs a subscription: start a free trial in FADE, or enter the key from your FADE email.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.73-build79/fade.-0.1.73-unsigned.ipa",
+          "size": 12350974,
+          "sha256": "31f24ade583a302f0f5d3decb11bce6bfc61b5eed98f1ab8a414e808f56a3645"
+        },
+        {
           "version": "0.1.56",
           "buildVersion": "60",
           "date": "2026-12-12T12:02:00Z",
