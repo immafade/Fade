@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.83",
+          "buildVersion": "98",
+          "date": "2026-12-15T23:23:00Z",
+          "localizedDescription": "Themes are back: pick Default or Video Game in Settings › Appearance › Theme.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.83-build98/fade.-0.1.83-unsigned.ipa",
+          "size": 12324055,
+          "sha256": "01dd1d5d39785695c0f89147a7cd73165ca0f6d72bee0267b9c320aba6d98c6a"
+        },
+        {
           "version": "0.1.82",
           "buildVersion": "96",
           "date": "2026-12-15T20:26:00Z",
