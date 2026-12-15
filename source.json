@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.77",
+          "buildVersion": "87",
+          "date": "2026-12-15T06:00:00Z",
+          "localizedDescription": "Map Style has Map and View sections, with Satellite back and a new Simplified map.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.77-build87/fade.-0.1.77-unsigned.ipa",
+          "size": 12304369,
+          "sha256": "ce666b3e192a8fe662dc23a3738dd81011e7cbf9f7362d2bcb4d09ed56e42501"
+        },
+        {
           "version": "0.1.76",
           "buildVersion": "85",
           "date": "2026-12-15T04:54:00Z",

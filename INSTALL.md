@@ -1,6 +1,6 @@
 # Install FADE
 
-Guide 78 · App 0.1.76 (85). [Phone-friendly guide](https://immafade.github.io/Fade/).
+Guide 79 · App 0.1.77 (87). [Phone-friendly guide](https://immafade.github.io/Fade/).
 
 You need an iPhone on iOS 27 or later, Wi-Fi, your Apple Account and your iPhone passcode. This way of installing is still being tested.
 
@@ -95,7 +95,7 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **No Install FADE button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, then paste the link below and tap **Get**, or tap **Choose an IPA** and pick the file from this kit.
 
-`https://github.com/immafade/Fade/releases/download/v0.1.76-build85/fade.-0.1.76-unsigned.ipa`
+`https://github.com/immafade/Fade/releases/download/v0.1.77-build87/fade.-0.1.77-unsigned.ipa`
 
 **Asked to use an App ID:** tap **Install**. FADE needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
@@ -107,6 +107,6 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 ## Downloads
 
-[FADE. IPA](https://github.com/immafade/Fade/releases/download/v0.1.76-build85/fade.-0.1.76-unsigned.ipa) · [Offline kit, guide 78](https://github.com/immafade/Fade/releases/download/v0.1.76-build85/fade.-install-kit-78.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
+[FADE. IPA](https://github.com/immafade/Fade/releases/download/v0.1.77-build87/fade.-0.1.77-unsigned.ipa) · [Offline kit, guide 79](https://github.com/immafade/Fade/releases/download/v0.1.77-build87/fade.-install-kit-79.zip) · [Checksums](https://immafade.github.io/Fade/SHA256SUMS.txt) · [Privacy](https://immafade.github.io/Fade/privacy.html)
 
 Enter your Apple password only in the installer or in FADE, never on a website.
