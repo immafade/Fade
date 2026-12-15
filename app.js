@@ -1,5 +1,6 @@
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
 function selectTab(tab, focus = false) {
   tabs.forEach((item) => {
@@ -8,7 +9,7 @@ function selectTab(tab, focus = false) {
     item.tabIndex = selected ? 0 : -1;
   });
   panels.forEach((panel) => { panel.hidden = panel.id !== tab.getAttribute('aria-controls'); });
-  if (focus) tab.focus();
+  if (focus) tab.focus({ preventScroll: true });
 }
 
 tabs.forEach((tab, index) => {
@@ -27,11 +28,12 @@ document.querySelectorAll('[data-select-tab]').forEach((link) => {
     if (!tab) return;
     event.preventDefault();
     selectTab(tab, true);
-    tab.closest('section').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    document.getElementById('start').scrollIntoView({ behavior: smooth() });
   });
 });
 
 const copyStatus = document.getElementById('copy-status');
+let statusTimeout;
 document.querySelectorAll('[data-copy]').forEach((button) => {
   const label = button.querySelector('.copy-label');
   const originalLabel = label.textContent;
@@ -39,14 +41,13 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
   let feedbackTimeout;
   button.addEventListener('click', async () => {
     window.clearTimeout(feedbackTimeout);
+    window.clearTimeout(statusTimeout);
     try {
       await navigator.clipboard.writeText(button.dataset.copy);
       label.textContent = 'Copied';
       copyStatus.textContent = `${contentKind} copied. Paste it into ${button.dataset.copyTarget || 'your terminal'}.`;
     } catch {
-      const source = button.dataset.copySource
-        ? document.getElementById(button.dataset.copySource)
-        : button.closest('.command').querySelector('code');
+      const source = document.getElementById(button.dataset.copySource);
       source.hidden = false;
       const range = document.createRange();
       range.selectNodeContents(source.querySelector('code') || source);
@@ -57,33 +58,36 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
       copyStatus.textContent = `${contentKind} selected. Use your device’s Copy action.`;
     }
     feedbackTimeout = window.setTimeout(() => { label.textContent = originalLabel; }, 2500);
+    statusTimeout = window.setTimeout(() => { copyStatus.textContent = ''; }, 4000);
   });
 });
 
+// Opened on a Mac (not an iPad): show the Mac way first.
+const onMac = /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
+if (onMac && !location.hash) selectTab(document.getElementById('tab-mac'));
+
+// Old links into the guide, and links that start on one way of installing.
+const legacy = {
+  '#refresh': 'renewal', '#help-shortcut': 'help-signing', '#help-alpha': 'help-install', '#install-sidestore': 'install',
+  '#help-updates': 'help-signing', '#have-sidestore': 'already-installed', '#mac': 'with-a-mac',
+};
+
 function applyStartingPoint() {
-  if (['#already-installed', '#have-sidestore'].includes(location.hash)) selectTab(document.getElementById('tab-existing'));
-  if (['#with-a-mac', '#mac'].includes(location.hash)) {
-    selectTab(document.getElementById('tab-mac'));
-    document.getElementById('start').scrollIntoView();
-  }
+  if (!location.hash) return;
+  const target = document.getElementById(legacy[location.hash] || location.hash.slice(1));
+  const panel = target?.closest('[role="tabpanel"]');
+  if (panel) selectTab(document.getElementById(panel.getAttribute('aria-labelledby')));
+  // Direct help links open their answer.
+  const help = target?.matches('details') ? target : target?.closest('details');
+  if (help) help.open = true;
+  if (legacy[location.hash] || panel) target?.scrollIntoView();
 }
 window.addEventListener('hashchange', applyStartingPoint);
 applyStartingPoint();
 
-// Direct help links reveal their answer before scrolling to it.
-function revealLinkedHelp() {
-  if (!location.hash) return;
-  const legacy = {'#refresh': 'renewal', '#help-shortcut': 'help-signing', '#help-alpha': 'help-install', '#install-sidestore': 'install'};
-  const target = document.getElementById(legacy[location.hash] || location.hash.slice(1));
-  const help = target?.matches('details') ? target : target?.closest('details');
-  if (help) help.open = true;
-  if (legacy[location.hash]) target?.scrollIntoView();
-}
-window.addEventListener('hashchange', revealLinkedHelp);
 document.querySelectorAll('a[href^="#help-"]').forEach((link) => {
   link.addEventListener('click', () => {
     const target = document.getElementById(link.hash.slice(1));
     if (target?.matches('details')) target.open = true;
   });
 });
-revealLinkedHelp();

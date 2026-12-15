@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "name": "FADE",
+  "name": "Fade",
   "identifier": "app.fade.source",
   "sourceURL": "https://immafade.github.io/Fade/source.json",
   "subtitle": "iPhone location simulation · development preview",
-  "description": "Official FADE source for existing compatible installers. Default setup installs FADE directly with siboot; signing renewal and later updates run inside FADE. Existing installer integrations remain optional recovery paths.",
+  "description": "Official Fade source for existing compatible installers. Default setup installs Fade directly with siboot; signing renewal and later updates run inside Fade. Existing installer integrations remain optional recovery paths.",
   "website": "https://immafade.github.io/Fade/",
   "iconURL": "https://immafade.github.io/Fade/app-icon.png",
   "tintColor": "00847C",
   "apps": [
     {
-      "name": "FADE",
+      "name": "Fade",
       "bundleIdentifier": "app.immafade.fade",
-      "developerName": "FADE",
+      "developerName": "Fade",
       "subtitle": "Development preview · iOS 27+",
-      "localizedDescription": "FADE provides fixed locations, routes, joystick movement, trip progress/ETA, mode-capped speed, dark mode and ten languages. Includes managed LocalDevVPN connections, experimental signing/renewal and internal updates, plus SideStore fallback. Updates preserve existing data. The optional shortcut unlock checkpoint showed no prompt in the reported locked test; use unlocked refresh for now.",
+      "localizedDescription": "Fade provides fixed locations, routes, joystick movement, trip progress/ETA, mode-capped speed, dark mode and ten languages. Includes managed LocalDevVPN connections, experimental signing/renewal and internal updates, plus SideStore fallback. Updates preserve existing data. The optional shortcut unlock checkpoint showed no prompt in the reported locked test; use unlocked refresh for now.",
       "iconURL": "https://immafade.github.io/Fade/app-icon.png",
       "tintColor": "00847C",
       "versions": [
@@ -31,7 +31,7 @@
           "version": "0.1.80",
           "buildVersion": "92",
           "date": "2026-12-15T08:03:00Z",
-          "localizedDescription": "Manage Subscription opens FADE's own page for your key, where you can cancel with no account to make.",
+          "localizedDescription": "Manage Subscription opens Fade's own page for your key, where you can cancel with no account to make.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.80-build92/fade.-0.1.80-unsigned.ipa",
           "size": 12325030,
           "sha256": "20412ea0a486f03eeb5d18e7088e238a81d44a768bcb929c95898946ea06e9a5"
@@ -40,7 +40,7 @@
           "version": "0.1.79",
           "buildVersion": "90",
           "date": "2026-12-15T07:34:00Z",
-          "localizedDescription": "After you pay from Start free trial, FADE unlocks by itself. No key to type.",
+          "localizedDescription": "After you pay from Start free trial, Fade unlocks by itself. No key to type.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.79-build90/fade.-0.1.79-unsigned.ipa",
           "size": 12324692,
           "sha256": "250e526bd58aea950c87eb6b1a2dfb8fba8fb903bbbcf2c27002a17ada61a011"
@@ -67,7 +67,7 @@
           "version": "0.1.75",
           "buildVersion": "83",
           "date": "2026-12-15T04:08:00Z",
-          "localizedDescription": "No more red badge on the FADE icon when an update is waiting.",
+          "localizedDescription": "No more red badge on the Fade icon when an update is waiting.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.75-build83/fade.-0.1.75-unsigned.ipa",
           "size": 12300559,
           "sha256": "ee3dd3f852f69010020ca0a8f11a5b09c7b3501d9670d37423295a9664c1f19b"
@@ -85,7 +85,7 @@
           "version": "0.1.73",
           "buildVersion": "79",
           "date": "2026-12-14T23:23:00Z",
-          "localizedDescription": "FADE now needs a subscription: start a free trial in FADE, or enter the key from your FADE email.",
+          "localizedDescription": "Fade now needs a subscription: start a free trial in Fade, or enter the key from your Fade email.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.73-build79/fade.-0.1.73-unsigned.ipa",
           "size": 12350974,
           "sha256": "31f24ade583a302f0f5d3decb11bce6bfc61b5eed98f1ab8a414e808f56a3645"
@@ -139,7 +139,7 @@
           "version": "0.1.51",
           "buildVersion": "55",
           "date": "2026-12-11T07:25:00Z",
-          "localizedDescription": "If FADE for Mac installed FADE and an update stops at Apple's certificate limit, FADE now says to install again from FADE for Mac instead of using a-Shell mini.",
+          "localizedDescription": "If Fade for Mac installed Fade and an update stops at Apple's certificate limit, Fade now says to install again from Fade for Mac instead of using a-Shell mini.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.51-build55/fade.-0.1.51-unsigned.ipa",
           "size": 8806340,
           "sha256": "545eb8bef28f3d755d8880d758a1f2c455e3f90ffa264f1d22fa16469a9bc0f0"
@@ -175,7 +175,7 @@
           "version": "0.1.48",
           "buildVersion": "51",
           "date": "2026-12-11T05:09:31Z",
-          "localizedDescription": "Updates can use the certificate of the app that installed FADE, so they no longer need room for a new one.",
+          "localizedDescription": "Updates can use the certificate of the app that installed Fade, so they no longer need room for a new one.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.48-build51/fade.-0.1.48-unsigned.ipa",
           "size": 8791762,
           "sha256": "04db5499a9d88124b66a7f53d596c8911938be4edd39e1d8174a60d18cba5552"
@@ -193,7 +193,7 @@
           "version": "0.1.46",
           "buildVersion": "49",
           "date": "2026-12-10T21:54:13Z",
-          "localizedDescription": "If your Apple Account has no room for another signing certificate, FADE lets you remove one and finishes the update.",
+          "localizedDescription": "If your Apple Account has no room for another signing certificate, Fade lets you remove one and finishes the update.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.46-build49/fade.-0.1.46-unsigned.ipa",
           "size": 8809382,
           "sha256": "66020aab34aeaf5c893898813c4091d9d0e99d7c78dd88c32cb1e78a91068238"
@@ -202,7 +202,7 @@
           "version": "0.1.45",
           "buildVersion": "48",
           "date": "2026-12-10T21:22:11Z",
-          "localizedDescription": "FADE has a new app icon.",
+          "localizedDescription": "Fade has a new app icon.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.45-build48/fade.-0.1.45-unsigned.ipa",
           "size": 8760717,
           "sha256": "ca90ae61c25c2dc4001e9f45231bc2ce918cdc6ff22c2f4b581323ba3a1790a6"
@@ -247,7 +247,7 @@
           "version": "0.1.40",
           "buildVersion": "43",
           "date": "2026-12-10T07:36:01Z",
-          "localizedDescription": "During a route the map follows the moving location, and follows again a few seconds after you move the map. The badge on Settings → Updates stays after reopening FADE.",
+          "localizedDescription": "During a route the map follows the moving location, and follows again a few seconds after you move the map. The badge on Settings → Updates stays after reopening Fade.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.40-build43/fade.-0.1.40-unsigned.ipa",
           "size": 7153272,
           "sha256": "3e36e29448dc0a2cdc1cbd9cca473d695451234517f541b3724eafe3d2bd88e0"
@@ -265,7 +265,7 @@
           "version": "0.1.38",
           "buildVersion": "41",
           "date": "2026-12-10T06:29:50Z",
-          "localizedDescription": "Opening FADE checks for a new version. While one is waiting, a badge shows on Settings → Updates and on the app icon.",
+          "localizedDescription": "Opening Fade checks for a new version. While one is waiting, a badge shows on Settings → Updates and on the app icon.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.38-build41/fade.-0.1.38-unsigned.ipa",
           "size": 7133931,
           "sha256": "dc033529d398e8a8c42e6d6be7d959cb70922b56b6c478eddab0003bb8cbf0e9"
@@ -274,7 +274,7 @@
           "version": "0.1.37",
           "buildVersion": "40",
           "date": "2026-12-10T06:16:29Z",
-          "localizedDescription": "FADE renews its signing on its own while it holds a place, on Wi-Fi. On iOS 27, Set Up Automatic Start shows the steps for the new Shortcuts app.",
+          "localizedDescription": "Fade renews its signing on its own while it holds a place, on Wi-Fi. On iOS 27, Set Up Automatic Start shows the steps for the new Shortcuts app.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.37-build40/fade.-0.1.37-unsigned.ipa",
           "size": 7131285,
           "sha256": "1c73fa982cfbac7041b0333a0abab2c683873a12f7164f57b53e12e6837b5b71"
@@ -283,7 +283,7 @@
           "version": "0.1.36",
           "buildVersion": "39",
           "date": "2026-12-10T05:48:19Z",
-          "localizedDescription": "When your schedules automation runs, it now also renews FADE's signing if it's due.",
+          "localizedDescription": "When your schedules automation runs, it now also renews Fade's signing if it's due.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.36-build39/fade.-0.1.36-unsigned.ipa",
           "size": 7121653,
           "sha256": "79225bc682f2b9686f861469f3a1855ff85b8b83a8ff2a02aa272be0c1067c1f"
@@ -310,7 +310,7 @@
           "version": "0.1.33",
           "buildVersion": "36",
           "date": "2026-12-10T04:37:53Z",
-          "localizedDescription": "The last rows of Settings and Saved, such as Reset FADE and the version, no longer sit under the tab bar.",
+          "localizedDescription": "The last rows of Settings and Saved, such as Reset Fade and the version, no longer sit under the tab bar.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.33-build36/fade.-0.1.33-unsigned.ipa",
           "size": 7126014,
           "sha256": "39180a2cdd4ca6ff16bfd6895266d15a2e4b0c53a4cce9e96d781f5db64b5d1f"
@@ -319,7 +319,7 @@
           "version": "0.1.32",
           "buildVersion": "35",
           "date": "2026-12-10T04:06:44Z",
-          "localizedDescription": "The Renew FADE Signing shortcut now works when it starts FADE in the background, and waits for sing-box MT to connect. The guide's Connection Health path is fixed.",
+          "localizedDescription": "The Renew Fade Signing shortcut now works when it starts Fade in the background, and waits for sing-box MT to connect. The guide's Connection Health path is fixed.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.32-build35/fade.-0.1.32-unsigned.ipa",
           "size": 7125929,
           "sha256": "c8424af016c8cde7fc8272e639743a16a041c8641977adc94826540a30164bad"
@@ -328,7 +328,7 @@
           "version": "0.1.31",
           "buildVersion": "34",
           "date": "2026-12-10T03:19:14Z",
-          "localizedDescription": "FADE uses sing-box MT first whenever it is installed, instead of opening LocalDevVPN.",
+          "localizedDescription": "Fade uses sing-box MT first whenever it is installed, instead of opening LocalDevVPN.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.31-build34/fade.-0.1.31-unsigned.ipa",
           "size": 7122895,
           "sha256": "956b3d8b0c671d05b56aaf886d6490df849c6f2281ce31a4c5d270b6aaf33912"
@@ -337,7 +337,7 @@
           "version": "0.1.30",
           "buildVersion": "33",
           "date": "2026-12-10T01:36:07Z",
-          "localizedDescription": "In-app updates also clear FADE's certificates from before its rename when Apple's limit is reached.",
+          "localizedDescription": "In-app updates also clear Fade's certificates from before its rename when Apple's limit is reached.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.30-build33/fade.-0.1.30-unsigned.ipa",
           "size": 7124625,
           "sha256": "51c841af8bffd3164d26ed87c8a258c983eda973096d3547b716127712f9507f"
@@ -346,7 +346,7 @@
           "version": "0.1.29",
           "buildVersion": "32",
           "date": "2026-12-10T01:23:05Z",
-          "localizedDescription": "LocalDevVPN left the App Store. FADE now works with sing-box MT (free) when LocalDevVPN is not installed. Already have LocalDevVPN? Keep using it.",
+          "localizedDescription": "LocalDevVPN left the App Store. Fade now works with sing-box MT (free) when LocalDevVPN is not installed. Already have LocalDevVPN? Keep using it.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.29-build32/fade.-0.1.29-unsigned.ipa",
           "size": 7124579,
           "sha256": "6bd6c0fe70b2af4d9de94039f5daebd536206f9d0f251142449faf109985b523"
@@ -355,7 +355,7 @@
           "version": "0.1.28",
           "buildVersion": "31",
           "date": "2026-12-10T01:09:33Z",
-          "localizedDescription": "In-app updates now clear FADE's own old signing certificates when Apple's limit is reached. Install this version once with the setup command.",
+          "localizedDescription": "In-app updates now clear Fade's own old signing certificates when Apple's limit is reached. Install this version once with the setup command.",
           "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.28-build31/fade.-0.1.28-unsigned.ipa",
           "size": 7102628,
           "sha256": "f362f78b1359b2c35a26e0f9145aeaa3c9d854f070b79536f8bcc7a6f3b87dbb"
@@ -391,8 +391,8 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "FADE uses the local network to securely pair with and control this iPhone through LocalDevVPN.",
-          "NSLocationWhenInUseUsageDescription": "FADE uses your location to show and recenter on your real position after a location session stops."
+          "NSLocalNetworkUsageDescription": "Fade uses the local network to securely pair with and control this iPhone through LocalDevVPN.",
+          "NSLocationWhenInUseUsageDescription": "Fade uses your location to show and recenter on your real position after a location session stops."
         }
       }
     }
