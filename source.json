@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.82",
+          "buildVersion": "96",
+          "date": "2026-12-15T20:26:00Z",
+          "localizedDescription": "The app's name is now written as Fade everywhere.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.82-build96/fade.-0.1.82-unsigned.ipa",
+          "size": 12324693,
+          "sha256": "2225fa8d1a59098ea9753cc5bfec0dc78b9fcd3bd634327c4ff5f266d2f21be6"
+        },
+        {
           "version": "0.1.81",
           "buildVersion": "94",
           "date": "2026-12-15T08:30:00Z",
