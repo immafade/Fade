@@ -61,7 +61,7 @@ Do this once, right after installing.
 **Start your free trial**
 
 1. Open Fade. Allow **Local Network** and **Location**.
-2. If Fade asks, tap **Start free trial**. You get 3 days free, then $5.99 a month.
+2. If Fade asks, tap **Start free trial**. You get 3 days free, then $7.99 a month.
 3. Have a key? Tap **Enter license key** instead.
 
 **Pair your iPhone**
