@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.81",
+          "buildVersion": "94",
+          "date": "2026-12-15T08:30:00Z",
+          "localizedDescription": "Checkout and Manage Subscription now open on account.immafade.app.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.81-build94/fade.-0.1.81-unsigned.ipa",
+          "size": 12325029,
+          "sha256": "3198020b3fb8af18e1b7db9f425abea3638431c1e3c2efd1600033cafe5ce710"
+        },
+        {
           "version": "0.1.80",
           "buildVersion": "92",
           "date": "2026-12-15T08:03:00Z",
