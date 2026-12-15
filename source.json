@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.74",
+          "buildVersion": "81",
+          "date": "2026-12-15T02:15:00Z",
+          "localizedDescription": "The Previous Session Interrupted card fits the screen, and Settings has Manage Subscription.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.74-build81/fade.-0.1.74-unsigned.ipa",
+          "size": 12300977,
+          "sha256": "b3d238284b31dd338d2f8ffdaf22344662089c199c9c812c376722a4b01b84a6"
+        },
+        {
           "version": "0.1.73",
           "buildVersion": "79",
           "date": "2026-12-14T23:23:00Z",
