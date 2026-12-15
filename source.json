@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.75",
+          "buildVersion": "83",
+          "date": "2026-12-15T04:08:00Z",
+          "localizedDescription": "No more red badge on the FADE icon when an update is waiting.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.75-build83/fade.-0.1.75-unsigned.ipa",
+          "size": 12300559,
+          "sha256": "ee3dd3f852f69010020ca0a8f11a5b09c7b3501d9670d37423295a9664c1f19b"
+        },
+        {
           "version": "0.1.74",
           "buildVersion": "81",
           "date": "2026-12-15T02:15:00Z",
