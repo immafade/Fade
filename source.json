@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.80",
+          "buildVersion": "92",
+          "date": "2026-12-15T08:03:00Z",
+          "localizedDescription": "Manage Subscription opens FADE's own page for your key, where you can cancel with no account to make.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.80-build92/fade.-0.1.80-unsigned.ipa",
+          "size": 12325030,
+          "sha256": "20412ea0a486f03eeb5d18e7088e238a81d44a768bcb929c95898946ea06e9a5"
+        },
+        {
           "version": "0.1.79",
           "buildVersion": "90",
           "date": "2026-12-15T07:34:00Z",
