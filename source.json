@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.79",
+          "buildVersion": "90",
+          "date": "2026-12-15T07:34:00Z",
+          "localizedDescription": "After you pay from Start free trial, FADE unlocks by itself. No key to type.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.79-build90/fade.-0.1.79-unsigned.ipa",
+          "size": 12324692,
+          "sha256": "250e526bd58aea950c87eb6b1a2dfb8fba8fb903bbbcf2c27002a17ada61a011"
+        },
+        {
           "version": "0.1.77",
           "buildVersion": "87",
           "date": "2026-12-15T06:00:00Z",
