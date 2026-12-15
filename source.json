@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.76",
+          "buildVersion": "85",
+          "date": "2026-12-15T04:54:00Z",
+          "localizedDescription": "Map Style is now Default or 3D, and 3D tilts the map with buildings in 3D.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.76-build85/fade.-0.1.76-unsigned.ipa",
+          "size": 12300663,
+          "sha256": "b32e4692fbb3e5413c5fc4fdd87d10caa2d6928fc19615818d0caa590d21070d"
+        },
+        {
           "version": "0.1.75",
           "buildVersion": "83",
           "date": "2026-12-15T04:08:00Z",
