@@ -20,17 +20,21 @@
 # If the IPA can't be fetched or checked, siboot still opens and the guide's
 # Install > Custom .ipa steps apply.
 #
-# siboot checks the VPN with a UDP echo that only LocalDevVPN answers.
-# Karing's loopback is checked over TCP, so vpn() also accepts a TCP connection
-# through 10.7.0.1 and makes siboot's VPN steps name Karing.
+# siboot 2.3.0 reaches the iPhone through WireGuard's Loopback tunnel and
+# answers it itself while it runs; its page shows how to set it up. It checks
+# the tunnel with a TCP connection through 10.7.0.1 that comes back to it,
+# as LocalDevVPN's does too.
+# loopback() swaps siboot's published WireGuard keys for a pair made once for
+# this iPhone (kept in .siboot/fade-loopback.key); the Loopback.conf siboot
+# saves gets them, and the app gets the same pair as Loopback.key.
 #
 # Written within what siboot's install.sh found a-Shell's dash allows: no
 # exit, no cd, no python3 -c, no heredoc; the Python is written with printf
 # and siboot starts on the last line, once dash has read the whole script.
 # Update FADE_URL and FADE_SHA256 with every app release
 # (Fade/scripts/check-setup-script.py compares them with versions.json).
-SIBOOT_COMMIT=8ef2e212193fe3d20e79e58c0f7a73be93ce2b32
-SIBOOT_SHA256=6f696923727d3318984f2ee0fa9cc7e740f0f5f236e7f9ae34a75fd1739b7abe
+SIBOOT_COMMIT=899a48652c096baa0ba36c8c0f28a6638e30c7c1
+SIBOOT_SHA256=c8e62ecf1ae624e983804e6ea9fc82d3b178299eded77ee99ffba720d6812337
 SIBOOT_URL=https://raw.githubusercontent.com/FrizzleM/siboot/$SIBOOT_COMMIT/ashell/bin/siboot.zip
 FADE_URL=https://github.com/immafade/Fade/releases/download/v0.1.84-build100/fade.-0.1.84-unsigned.ipa
 FADE_SHA256=e7fc3563ed1ae828af922c702bab878cefb329764f38d1a6c52c217aec9eb9d1
@@ -89,87 +93,56 @@ if [ "$ok" = 1 ]; then
     '    added.append(build)' \
     '' \
     '' \
-    'def vpn(app, main):' \
-    '    """siboot asks whether the VPN is on with a UDP echo, which only' \
-    '    LocalDevVPN answers; Karing is checked over TCP. A TCP' \
-    '    connection through 10.7.0.1 counts too, and siboot names both apps."""' \
+    'def loopback():' \
+    '    """siboot comes with SideStore keys that everyone knows: with them, any' \
+    '    app holding the port could answer WireGuard. So siboot answers with keys' \
+    '    made once for this iPhone and kept in its folder. The Loopback.conf it' \
+    '    saves gets them, and Fade gets the same pair inside the app' \
+    '    (Loopback.key), so one Loopback tunnel serves both. Returns the pair."""' \
+    '    import base64' \
+    '    from siboot import crypto, state' \
+    '    from siboot.device import wireguard' \
+    '    path = os.path.join(state.home(), "fade-loopback.key")' \
     '    try:' \
-    '        import socket' \
-    '        from siboot import web' \
-    '        from siboot.device import session' \
-    '    except Exception:' \
-    '        return' \
-    '    q = chr(39)' \
-    '    play = "Open Karing and turn it on, or connect LocalDevVPN."' \
-    '    words = [("Connect LocalDevVPN", "Turn on the VPN"),' \
-    '             ("Open LocalDevVPN and tap Connect.", play),' \
-    '             ("Checking Wi-Fi and LocalDevVPN", "Checking Wi-Fi and the VPN"),' \
-    '             ("Check LocalDevVPN", "Check the VPN"),' \
-    '             ("2. LocalDevVPN: Connect, on Wi-Fi", "2. VPN on (Karing), on Wi-Fi"),' \
-    '             (q + "LocalDevVPN" + q, q + "VPN" + q)]' \
+    '        with open(path, "rb") as f:' \
+    '            keys = f.read()' \
+    '    except OSError:' \
+    '        keys = b""' \
+    '    if len(keys) != 64:' \
+    '        made = bytearray(os.urandom(64))' \
+    '        for start in (0, 32):' \
+    '            made[start] &= 248' \
+    '            made[start + 31] = (made[start + 31] & 127) | 64' \
+    '        keys = bytes(made)' \
+    '        os.makedirs(state.home(), exist_ok=True)' \
+    '        with open(path + ".new", "wb") as f:' \
+    '            f.write(keys)' \
+    '        os.chmod(path + ".new", 0o600)' \
+    '        os.replace(path + ".new", path)' \
+    '    server, client = keys[:32], keys[32:]' \
+    '    client_public = crypto.x25519_private(client)[1]' \
+    '    server_public = crypto.x25519_private(server)[1]' \
+    '    base = wireguard.Reflector' \
     '' \
-    '    def fix(x):' \
-    '        if isinstance(x, bytes):' \
-    '            return fix(x.decode("utf-8")).encode("utf-8")' \
-    '        if isinstance(x, str):' \
-    '            for old, new in words:' \
-    '                x = x.replace(old, new)' \
-    '            return x' \
-    '        if isinstance(x, (list, tuple)):' \
-    '            return type(x)(fix(v) for v in x)' \
-    '        if isinstance(x, dict):' \
-    '            return {k: fix(v) for k, v in x.items()}' \
-    '        return x' \
-    '' \
-    '    echo = session.udp_echo' \
-    '' \
-    '    def reaches(host, data, wait):' \
-    '        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)' \
-    '        s.settimeout(min(wait, 0.6))' \
-    '        try:' \
-    '            s.connect((host, session.PAIRING_PORT))' \
-    '            return True' \
-    '        except OSError:' \
-    '            pass' \
-    '        finally:' \
-    '            s.close()' \
-    '        return echo(host, data, wait)' \
-    '' \
-    '    session.udp_echo = reaches' \
-    '    session.NO_VPN = "The VPN is off. " + play' \
-    '    session.NO_ROUTE = "No connection to this iPhone. Join Wi-Fi and turn on the VPN."' \
-    '' \
-    '    def wrap(owner, name):' \
-    '        original = getattr(owner, name, None)' \
-    '        if original is None:' \
-    '            return' \
-    '' \
-    '        def wrapped(*args, **kw):' \
-    '            return fix(original(*fix(args), **fix(kw)))' \
-    '        setattr(owner, name, wrapped)' \
-    '' \
-    '    for owner, name in ((app.App, "guide"), (app.App, "status"),' \
-    '                        (app.Failure, "__init__"), (main, "checklist")):' \
-    '        wrap(owner, name)' \
-    '    real = web.pkgutil' \
-    '' \
-    '    class Page:' \
-    '        def __getattr__(self, name):' \
-    '            return getattr(real, name)' \
-    '' \
-    '        def get_data(self, package, name):' \
-    '            data = real.get_data(package, name)' \
-    '            return fix(data) if data and name.endswith(".html") else data' \
-    '' \
-    '    web.pkgutil = Page()' \
+    '    class Reflector(base):' \
+    '        def __init__(self, host=wireguard.HOST, port=wireguard.PORT, private=None, peer=None):' \
+    '            base.__init__(self, host, port, server, client_public)' \
+    '    wireguard.Reflector = Reflector' \
+    '    wireguard.SERVER_PRIVATE, wireguard.CLIENT_PUBLIC = server, client_public' \
+    '    wireguard.CONFIG = ("[Interface]\nPrivateKey = %s\nAddress = 10.7.0.10/24\n\n[Peer]\nPublicKey = %s\n"' \
+    '                        "AllowedIPs = 10.7.0.1/32\nEndpoint = 127.0.0.1:51820\n"' \
+    '                        % (base64.b64encode(client).decode(), base64.b64encode(server_public).decode()))' \
+    '    return keys' \
     '' \
     '' \
-    'def keyed(ipa, out):' \
+    '' \
+    'def keyed(ipa, out, loopback_keys):' \
     '    """A copy of the checked IPA with siboot’s signing key inside the app, as' \
-    '    SharedSigningKey.der, and the buyer’s Fade key as AccessKey.txt. Fade' \
-    '    then signs its updates with the certificate siboot signs it with, needs' \
-    '    no room for one of its own, and gets its updates with that key."""' \
-    '    extra = {}' \
+    '    SharedSigningKey.der, the buyer’s Fade key as AccessKey.txt and the' \
+    '    Loopback keys as Loopback.key. Fade then signs its updates with the' \
+    '    certificate siboot signs it with, needs no room for one of its own,' \
+    '    gets its updates with that key and answers the same WireGuard tunnel."""' \
+    '    extra = {"Loopback.key": loopback_keys}' \
     '    try:' \
     '        from siboot import crypto' \
     '        from siboot.apple import portal' \
@@ -220,17 +193,14 @@ if [ "$ok" = 1 ]; then
     '    print("siboot %s is installed." % version)' \
     '    use(placed)' \
     '    from siboot import app, catalog, main, state' \
-    '    try:' \
-    '        vpn(app, main)' \
-    '    except Exception as e:' \
-    '        print("VPN check unchanged (%s)." % e)' \
+    '    keys = loopback()' \
     '    ipa = os.path.join(catalog.downloads_dir(), "Custom.ipa")' \
     '    got = os.path.join(work, "fade.ipa")' \
     '    if digest(got) == fade_sha:' \
     '        os.makedirs(catalog.downloads_dir(), exist_ok=True)' \
     '        os.replace(got, ipa)' \
     '    if digest(ipa) == fade_sha:' \
-    '        chosen = keyed(ipa, os.path.join(catalog.downloads_dir(), "fade.ipa"))' \
+    '        chosen = keyed(ipa, os.path.join(catalog.downloads_dir(), "fade.ipa"), keys)' \
     '' \
     '        class Fade(app.App):' \
     '            def __init__(self):' \
@@ -250,7 +220,7 @@ if [ "$ok" = 1 ]; then
     '    state.remove_tree(work)' \
     '    code = main.main([])' \
     '    if code == main.UPDATED:' \
-    '        print("Type siboot to open it.")' \
+    '        print("Paste the line again to open it.")' \
     '        return 0' \
     '    return code' \
     '' \
@@ -264,7 +234,7 @@ if [ "$ok" = 1 ]; then
     '    code = 1' \
     'sys.exit(code)' \
     > "$WORK/open.py"
-  echo "Downloading siboot 2.1.0..."
+  echo "Downloading siboot 2.3.0..."
   curl -fsSL --connect-timeout 20 -o "$WORK/siboot.zip" "$SIBOOT_URL"
   echo "Downloading Fade ..."
   curl -fsSL --connect-timeout 20 -o "$WORK/fade.ipa" "$FADE_URL"

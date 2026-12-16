@@ -13,17 +13,9 @@ Open **Fade → Settings → Updates → Check for Updates → Install Update**.
 ### 1. Get two free apps
 
 - [a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)
-- [Karing](https://apps.apple.com/app/karing/id6472431552)
+- [WireGuard](https://apps.apple.com/app/wireguard/id1441195209)
 
-Then set up Karing:
-
-1. Open Karing. Skip any profile or server steps.
-2. Tap **Settings → TUN**. In **Loopback Address**, type **10.7.0.1**. Type it even if it already shows in grey.
-3. In Karing's **Settings**, turn on **Always-on Connection**.
-4. Go back to Karing's home screen and tap the connect button. Tap **Allow** if asked.
-5. Stay on Wi-Fi.
-
-Already have LocalDevVPN? Keep using it. Open it and tap **Connect** instead.
+Stay on Wi-Fi.
 
 ### 2. Start the installer
 
@@ -33,7 +25,18 @@ Open a-Shell mini, paste this and press Return:
 
 Tap **Allow** if asked about Local Network. Wait for the installer screen.
 
-### 3. Install Fade
+### 3. Turn on Loopback
+
+The installer shows **Turn on Loopback** the first time.
+
+1. Tap **Set up Loopback**, then **Save Loopback.conf**.
+2. Open WireGuard. Tap **+ → Create from file or archive**.
+3. Pick **Loopback.conf** in **On My iPhone → a-Shell mini → siboot**. Tap **Allow**.
+4. Turn **Loopback** on and go back to a-Shell mini.
+
+Leave Loopback on. Only Fade uses it, so your other apps work as normal. WireGuard already has a Loopback? Delete it first.
+
+### 4. Install Fade
 
 1. Tap **Install Fade**
 2. Leave the small video playing.
@@ -52,7 +55,7 @@ Fade for Mac installs the iPhone app for you. It needs macOS 26.
 5. In Fade for Mac, click **↓** next to your iPhone in the sidebar.
 6. Sign in with your Apple Account, click **Install** and enter the code Apple sends. Keep the iPhone unlocked.
 7. On the iPhone, open **Settings → General → VPN & Device Management** and trust your Apple Account.
-8. Get Karing and set it up as in "1. Get two free apps", then turn it on. Already have LocalDevVPN? Connect it instead.
+8. On the iPhone, get [WireGuard](https://apps.apple.com/app/wireguard/id1441195209). Open Fade, tap the status at the top left, then **Add Loopback**. Pick **WireGuard**, tap **Allow** and turn **Loopback** on.
 
 ## Set up Fade
 
@@ -80,31 +83,26 @@ Open Fade on Wi-Fi every few days so it does not expire.
 
 ## Use Fade
 
-Turn Karing on first. Then:
+Turn Loopback on in WireGuard first (or your other VPN app). Then:
 
 1. Search with **Where to?** and tap a place, or drop a pin on the map.
 2. Tap **Set Location**. Or tap **Walk, Drive or Cycle**, then **Start**.
 3. When you're done, tap **Stop & Restore** and wait until your real location is back.
 
-Keep Karing on until then.
+Keep it on until then.
 
 **Starting on 4G or 5G**
 
-1. Start your location.
-2. Turn mobile data off and go back to Fade.
-3. When Fade shows **Turn Mobile Data Back On**, turn it on and tap **Done**.
-
-Waiting more than a minute? Cancel and turn mobile data back on.
+Join Wi-Fi to start your location. Fade can't start it on mobile data.
 
 ## Update Fade
 
 1. Tap **Stop & Restore** if a location is running.
 2. Open **Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi.
-3. Using LocalDevVPN? Turn it off yourself afterwards.
 
 ## Need a hand?
 
-**Where is Developer Mode?** Open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then turn Karing on and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
+**Where is Developer Mode?** Open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then turn Loopback on in WireGuard and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
 
 **There's no Install Fade button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, paste this link and tap **Get**:
 
@@ -112,11 +110,11 @@ Waiting more than a minute? Cancel and turn mobile data back on.
 
 **It asks me to use an App ID:** tap **Install**. Fade needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 
-**An update or renewal fails:** check Wi-Fi and Karing are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Install again the way you first did: the setup command, or Fade for Mac. Do not delete Fade: you would lose your saved places. Do not revoke certificates or delete other apps.
+**An update or renewal fails:** check Wi-Fi and Loopback are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Install again the way you first did: the setup command, or Fade for Mac. Do not delete Fade: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**My location won't start:** open Karing and turn it on (or connect LocalDevVPN). In Karing, check **Settings → TUN → Loopback Address** says 10.7.0.1 in black. Then in Fade, open Settings → Help & Feedback → Connection Health and follow the steps. Do not delete the app.
+**My location won't start:** join Wi-Fi and turn Loopback on in WireGuard. Close a-Shell mini if it's open. Fade says Loopback doesn't match? Delete it in WireGuard, then tap **Add Loopback** in Fade. Then in Fade, open Settings → Help & Feedback → Connection Health and follow the steps. Do not delete the app.
 
-**My real location isn't back:** keep Fade open and Karing on. Tap **Try Again** if shown. Other apps can take a moment to catch up.
+**My real location isn't back:** keep Fade open and Loopback on. Tap **Try Again** if shown. Other apps can take a moment to catch up.
 
 **Fade says it's locked:** your trial or subscription ended, or Fade couldn't check it. Connect to the internet, open Fade and tap the button it shows. Just paid? Wait a minute, then tap **Restore access**.
 
