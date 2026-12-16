@@ -36,8 +36,8 @@
 SIBOOT_COMMIT=899a48652c096baa0ba36c8c0f28a6638e30c7c1
 SIBOOT_SHA256=c8e62ecf1ae624e983804e6ea9fc82d3b178299eded77ee99ffba720d6812337
 SIBOOT_URL=https://raw.githubusercontent.com/FrizzleM/siboot/$SIBOOT_COMMIT/ashell/bin/siboot.zip
-FADE_URL=https://github.com/immafade/Fade/releases/download/v0.1.84-build100/fade.-0.1.84-unsigned.ipa
-FADE_SHA256=e7fc3563ed1ae828af922c702bab878cefb329764f38d1a6c52c217aec9eb9d1
+FADE_URL=https://github.com/immafade/Fade/releases/download/v0.1.88-build105/fade.-0.1.88-unsigned.ipa
+FADE_SHA256=63257f43e0282b3016ce150aea98237a3832590e59aafaf0e6c66f268c0a1830
 FADE_ACCESS_KEY=
 
 DOCS="$HOME/Documents"

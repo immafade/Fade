@@ -1,6 +1,6 @@
 # Get Fade on your iPhone
 
-Guide 86 · App 0.1.84 (100). The same steps, with buttons: [the Fade guide](https://immafade.github.io/Fade/).
+Guide 87 · App 0.1.88 (105). The same steps, with buttons: [the Fade guide](https://immafade.github.io/Fade/).
 
 You need an iPhone on iOS 27 or later, Wi-Fi, your Apple Account and your iPhone passcode. The download is free.
 
@@ -106,7 +106,7 @@ Join Wi-Fi to start your location. Fade can't start it on mobile data.
 
 **There's no Install Fade button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, paste this link and tap **Get**:
 
-`https://github.com/immafade/Fade/releases/download/v0.1.84-build100/fade.-0.1.84-unsigned.ipa`
+`https://github.com/immafade/Fade/releases/download/v0.1.88-build105/fade.-0.1.88-unsigned.ipa`
 
 **It asks me to use an App ID:** tap **Install**. Fade needs one App ID the first time you install it with an Apple Account. Updates use the same one. No App IDs left? Wait for the date shown, or use another Apple Account.
 

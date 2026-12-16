@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.88",
+          "buildVersion": "105",
+          "date": "2026-12-16T09:09:00Z",
+          "localizedDescription": "Fade now works with WireGuard: get it, then tap Add Loopback in Fade.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.88-build105/fade.-0.1.88-unsigned.ipa",
+          "size": 12364939,
+          "sha256": "63257f43e0282b3016ce150aea98237a3832590e59aafaf0e6c66f268c0a1830"
+        },
+        {
           "version": "0.1.84",
           "buildVersion": "100",
           "date": "2026-12-16T00:21:00Z",
