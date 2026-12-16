@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.84",
+          "buildVersion": "100",
+          "date": "2026-12-16T00:21:00Z",
+          "localizedDescription": "One Finding real location pill, the map shows where you are above the card, and no more blank Video Game map.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.84-build100/fade.-0.1.84-unsigned.ipa",
+          "size": 12325999,
+          "sha256": "e7fc3563ed1ae828af922c702bab878cefb329764f38d1a6c52c217aec9eb9d1"
+        },
+        {
           "version": "0.1.83",
           "buildVersion": "98",
           "date": "2026-12-15T23:23:00Z",
