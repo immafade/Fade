@@ -27,6 +27,9 @@
 # loopback() swaps siboot's published WireGuard keys for a pair made once for
 # this iPhone (kept in .siboot/fade-loopback.key); the Loopback.conf siboot
 # saves gets them, and the app gets the same pair as Loopback.key.
+# amnezia() has siboot's page, messages and App Store button name AmneziaWG,
+# which imports the same Loopback.conf and keeps running with mobile data
+# off; only words change, in memory, never siboot's files or checks.
 #
 # Written within what siboot's install.sh found a-Shell's dash allows: no
 # exit, no cd, no python3 -c, no heredoc; the Python is written with printf
@@ -136,12 +139,79 @@ if [ "$ok" = 1 ]; then
     '' \
     '' \
     '' \
+    'def amnezia_words(text):' \
+    '    """siboot’s words with AmneziaWG for WireGuard: AmneziaWG imports the same' \
+    '    Loopback.conf and keeps running with mobile data off, so the guide names' \
+    '    it. What siboot says only of WireGuard (it stops in Airplane Mode) goes."""' \
+    '    import re' \
+    '    text = re.sub(r"WireGuard works only while siboot runs, and stops in Airplane Mode, "' \
+    '                  r"so Mobile Data Mode can.t use it\.", "Loopback works only while siboot runs. Install on Wi-Fi.", text)' \
+    '    text = re.sub(r":\s*WireGuard stops in Airplane Mode, so Mobile Data Mode can.t use it\.", ".", text)' \
+    '    return text.replace("WireGuard", "AmneziaWG")' \
+    '' \
+    '' \
+    'def amnezia():' \
+    '    """siboot’s page, messages and App Store button name AmneziaWG. Only words' \
+    '    change, in memory: siboot’s files, its checks and the names it compares' \
+    '    stay as they are, and nothing here stops setup."""' \
+    '    try:' \
+    '        from siboot import loopback as tunnel' \
+    '        tunnel.WIREGUARD_STORE = "https://apps.apple.com/app/amneziawg/id6478942365"' \
+    '    except Exception:' \
+    '        pass' \
+    '    try:' \
+    '        from siboot.device import session' \
+    '        for name in ("NO_VPN", "NO_ROUTE", "WIREGUARD_TAKEN", "MOBILE_DATA_WIREGUARD"):' \
+    '            if isinstance(getattr(session, name, None), str):' \
+    '                setattr(session, name, amnezia_words(getattr(session, name)))' \
+    '    except Exception:' \
+    '        pass' \
+    '    try:' \
+    '        from siboot import app' \
+    '        guide = app.route_guide' \
+    '' \
+    '        def route_guide(why):' \
+    '            found = guide(why)' \
+    '            try:' \
+    '                found["steps"] = [amnezia_words(s) for s in found["steps"]]' \
+    '            except Exception:' \
+    '                pass' \
+    '            return found' \
+    '        app.route_guide = route_guide' \
+    '    except Exception:' \
+    '        pass' \
+    '    try:' \
+    '        from siboot import main' \
+    '        checklist = main.checklist' \
+    '        main.checklist = lambda *a, **k: [amnezia_words(s) for s in checklist(*a, **k)]' \
+    '    except Exception:' \
+    '        pass' \
+    '    try:' \
+    '        from siboot import web' \
+    '        files = web.pkgutil' \
+    '' \
+    '        class Files:' \
+    '            def __getattr__(self, name):' \
+    '                return getattr(files, name)' \
+    '' \
+    '            def get_data(self, package, resource):' \
+    '                data = files.get_data(package, resource)' \
+    '                if resource == "web.html" and data:' \
+    '                    page = amnezia_words(data.decode("utf-8"))' \
+    '                    page = page.replace("+ d.via :", "+ d.via.replace(/WireGuard/, \"AmneziaWG\") :")' \
+    '                    data = page.encode("utf-8")' \
+    '                return data' \
+    '        web.pkgutil = Files()' \
+    '    except Exception:' \
+    '        pass' \
+    '' \
+    '' \
     'def keyed(ipa, out, loopback_keys):' \
     '    """A copy of the checked IPA with siboot’s signing key inside the app, as' \
     '    SharedSigningKey.der, the buyer’s Fade key as AccessKey.txt and the' \
     '    Loopback keys as Loopback.key. Fade then signs its updates with the' \
     '    certificate siboot signs it with, needs no room for one of its own,' \
-    '    gets its updates with that key and answers the same WireGuard tunnel."""' \
+    '    gets its updates with that key and answers the same Loopback tunnel."""' \
     '    extra = {"Loopback.key": loopback_keys}' \
     '    try:' \
     '        from siboot import crypto' \
@@ -194,6 +264,7 @@ if [ "$ok" = 1 ]; then
     '    use(placed)' \
     '    from siboot import app, catalog, main, state' \
     '    keys = loopback()' \
+    '    amnezia()' \
     '    ipa = os.path.join(catalog.downloads_dir(), "Custom.ipa")' \
     '    got = os.path.join(work, "fade.ipa")' \
     '    if digest(got) == fade_sha:' \

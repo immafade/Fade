@@ -13,7 +13,7 @@ Open **Fade → Settings → Updates → Check for Updates → Install Update**.
 ### 1. Get two free apps
 
 - [a-Shell mini](https://apps.apple.com/app/a-shell-mini/id1543537943)
-- [WireGuard](https://apps.apple.com/app/wireguard/id1441195209)
+- [AmneziaWG](https://apps.apple.com/app/amneziawg/id6478942365)
 
 Stay on Wi-Fi.
 
@@ -30,11 +30,11 @@ Tap **Allow** if asked about Local Network. Wait for the installer screen.
 The installer shows **Turn on Loopback** the first time.
 
 1. Tap **Set up Loopback**, then **Save Loopback.conf**.
-2. Open WireGuard. Tap **+ → Create from file or archive**.
+2. Open AmneziaWG. Tap **+ → Create from file or archive**.
 3. Pick **Loopback.conf** in **On My iPhone → a-Shell mini → siboot**. Tap **Allow**.
 4. Turn **Loopback** on and go back to a-Shell mini.
 
-Leave Loopback on. Only Fade uses it, so your other apps work as normal. WireGuard already has a Loopback? Delete it first.
+Leave Loopback on. Only Fade uses it, so your other apps work as normal. AmneziaWG already has a Loopback? Delete it first.
 
 ### 4. Install Fade
 
@@ -55,7 +55,7 @@ Fade for Mac installs the iPhone app for you. It needs macOS 26.
 5. In Fade for Mac, click **↓** next to your iPhone in the sidebar.
 6. Sign in with your Apple Account, click **Install** and enter the code Apple sends. Keep the iPhone unlocked.
 7. On the iPhone, open **Settings → General → VPN & Device Management** and trust your Apple Account.
-8. On the iPhone, get [WireGuard](https://apps.apple.com/app/wireguard/id1441195209). Open Fade, tap the status at the top left, then **Add Loopback**. Pick **WireGuard**, tap **Allow** and turn **Loopback** on.
+8. On the iPhone, get [AmneziaWG](https://apps.apple.com/app/amneziawg/id6478942365). Open Fade, tap the status at the top left, then **Add Loopback File**. Pick **AmneziaWG**, tap **Allow** and turn **Loopback** on.
 
 ## Set up Fade
 
@@ -83,7 +83,7 @@ Open Fade on Wi-Fi every few days so it does not expire.
 
 ## Use Fade
 
-Turn Loopback on in WireGuard first (or your other VPN app). Then:
+Turn Loopback on in AmneziaWG first (or your other VPN app). Then:
 
 1. Search with **Where to?** and tap a place, or drop a pin on the map.
 2. Tap **Set Location**. Or tap **Walk, Drive or Cycle**, then **Start**.
@@ -102,7 +102,7 @@ Join Wi-Fi to start your location. Fade can't start it on mobile data.
 
 ## Need a hand?
 
-**Where is Developer Mode?** Open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then turn Loopback on in WireGuard and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
+**Where is Developer Mode?** Open Settings → Privacy & Security → Developer Mode. Turn it on and restart if asked. Then turn Loopback on in AmneziaWG and paste the setup command into a-Shell mini again. Asked to trust a developer? Open Settings → General → VPN & Device Management.
 
 **There's no Install Fade button:** paste the setup command again on Wi-Fi. Still missing? In the installer, choose **Install → Custom .ipa**, paste this link and tap **Get**:
 
@@ -112,7 +112,7 @@ Join Wi-Fi to start your location. Fade can't start it on mobile data.
 
 **An update or renewal fails:** check Wi-Fi and Loopback are on. Tap Stop & Restore first. Sign in with the same Apple Account. Still failing? Install again the way you first did: the setup command, or Fade for Mac. Do not delete Fade: you would lose your saved places. Do not revoke certificates or delete other apps.
 
-**My location won't start:** join Wi-Fi and turn Loopback on in WireGuard. Close a-Shell mini if it's open. Fade says Loopback doesn't match? Delete it in WireGuard, then tap **Add Loopback** in Fade. Then in Fade, open Settings → Help & Feedback → Connection Health and follow the steps. Do not delete the app.
+**My location won't start:** turn Loopback on in AmneziaWG. Close a-Shell mini if it's open. On mobile data? Turn mobile data off, then on for 5 seconds, then off again. Still using WireGuard? Get AmneziaWG, then tap **Add Loopback File** in Fade. Fade says Loopback doesn't match? Delete it in AmneziaWG, then tap **Add Loopback File** in Fade. Then in Fade, open Settings → Help & Feedback → Connection Health and follow the steps. Do not delete the app.
 
 **My real location isn't back:** keep Fade open and Loopback on. Tap **Try Again** if shown. Other apps can take a moment to catch up.
 
