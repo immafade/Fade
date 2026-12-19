@@ -19,6 +19,15 @@
       "tintColor": "00847C",
       "versions": [
         {
+          "version": "0.1.101",
+          "buildVersion": "119",
+          "date": "2026-12-19T11:17:00Z",
+          "localizedDescription": "Fade now uses AmneziaWG, which works on mobile data, and updates have a new look.",
+          "downloadURL": "https://github.com/immafade/Fade/releases/download/v0.1.101-build119/fade.-0.1.101-unsigned.ipa",
+          "size": 12464026,
+          "sha256": "55a2d6fd3457001ccaa25ad979c1eb1256bd2ae9cf6924489305573fdec448b1"
+        },
+        {
           "version": "0.1.88",
           "buildVersion": "105",
           "date": "2026-12-16T09:09:00Z",
