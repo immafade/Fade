@@ -6,7 +6,7 @@ You need an iPhone on iOS 27 or later, Wi-Fi, your Apple Account and your iPhone
 
 ## Already have Fade?
 
-Open **Fade → Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi. Do not delete the app.
+Open **Fade → Settings → Updates → Check for Updates → Update Now** (Install Update in older versions). Stay on Wi-Fi. Do not delete the app.
 
 ## Install on iPhone
 
@@ -93,12 +93,12 @@ Keep it on until then.
 
 **Starting on 4G or 5G**
 
-Join Wi-Fi to start your location. Fade can't start it on mobile data.
+Turn Loopback on in AmneziaWG. Then follow the steps Fade shows: turn mobile data off, then on for 5 seconds, then off again. When Fade says **Connected**, turn mobile data back on.
 
 ## Update Fade
 
 1. Tap **Stop & Restore** if a location is running.
-2. Open **Settings → Updates → Check for Updates → Install Update**. Stay on Wi-Fi.
+2. Open **Settings → Updates → Check for Updates → Update Now** (Install Update in older versions). Stay on Wi-Fi.
 
 ## Need a hand?
 

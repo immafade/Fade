@@ -18,7 +18,7 @@ body:
     id: installation
     attributes:
       label: Installation method
-      options: [Xcode, SideStore, LiveContainer, Other]
+      options: [Setup command in a-Shell mini, Fade for Mac, Other]
   - type: textarea
     id: steps
     attributes:
